@@ -1,0 +1,1089 @@
+[21:59:18] Node 4: Database initialized
+[21:59:18] Node 4: STARTED (view=1, primary=n1)
+[21:59:18] Node 4: Started RPC listener
+[21:59:29] Node 4: Status changed to LIVE
+[21:59:29] Node 4: Status changed to NON-BYZANTINE
+[21:59:29] Node 4: Received request (H-> amt=0 t=1)
+[21:59:29] Node 4: Read-only result H balance=10
+[21:59:29] Node 4: Received request (A->B amt=1 t=1)
+[21:59:29] Node 4: Received request (C->D amt=1 t=1)
+[21:59:29] Node 4: Forwarding client request to primary 1
+[21:59:29] Node 4: Received request (E->F amt=1 t=1)
+[21:59:29] Node 4: Forwarding client request to primary 1
+[21:59:29] Node 4: Received request (G->H amt=1 t=1)
+[21:59:29] Node 4: Forwarding client request to primary 1
+[21:59:29] Node 4: Added pending request (queue=1)
+[21:59:29] Node 4: Forwarding client request to primary 1
+[21:59:29] Node 4: Started request timer
+[21:59:29] Node 4: Added pending request (queue=2)
+[21:59:29] Node 4: Added pending request (queue=3)
+[21:59:29] Node 4: Added pending request (queue=4)
+[21:59:35] Node 4: REQUEST TIMEOUT - initiating view change
+[21:59:35] Node 4: Constructing ViewChange v=1->2
+[21:59:35] [VC-TIMEOUT] Node 4: VC from n4 for v=2 n=0 C=no P_count=0
+[21:59:35] Node 4: Broadcasting ViewChange v=1->2
+[21:59:35] Node 4: Entering VIEW CHANGE mode
+[21:59:35] [VIEW-CHANGE] Node 4: Stopped request timer during VC
+[21:59:35] [DBG-Send] Node 4: dialing n1 for NodeService.ViewChange
+[21:59:35] [DBG-Send] Node 4: dialing n2 for NodeService.ViewChange
+[21:59:35] [DBG-Reply] Node 4: NodeService.ViewChange -> 127.0.0.1:8001 reply=node_failed
+[21:59:35] [DBG-Send] Node 4: dialing n3 for NodeService.ViewChange
+[21:59:35] [DBG-Reply] Node 4: NodeService.ViewChange -> 127.0.0.1:8002 reply=node_failed
+[21:59:35] [DBG-Send] Node 4: dialing n5 for NodeService.ViewChange
+[21:59:35] [VIEW-CHANGE] Node 4: Received ViewChange from n6 for v=2 (current_view=1)
+[21:59:35] [VIEW-CHANGE] Node 4: Received ViewChange from n3 for v=2 (current_view=1)
+[21:59:35] [DBG-Send] Node 4: dialing n6 for NodeService.ViewChange
+[21:59:35] [VIEW-CHANGE] Node 4: Signature verified for ViewChange from n6 v=2
+[21:59:35] [VIEW-CHANGE] Node 4: Received ViewChange from n7 for v=2 (current_view=1)
+[21:59:35] [VIEW-CHANGE] Node 4: Received ViewChange from n5 for v=2 (current_view=1)
+[21:59:35] [VIEW-CHANGE] Node 4: Signature verified for ViewChange from n3 v=2
+[21:59:35] [DBG-Send] Node 4: dialing n7 for NodeService.ViewChange
+[21:59:35] [VC-RECV] Node 4: VC from n6 for v=2 n=0 C=no P_count=0
+[21:59:35] [VIEW-CHANGE] Node 4: Signature verified for ViewChange from n7 v=2
+[21:59:35] [VIEW-CHANGE] Node 4: Signature verified for ViewChange from n5 v=2
+[21:59:35] [VC-RECV] Node 4: VC from n3 for v=2 n=0 C=no P_count=0
+[21:59:35] [VIEW-CHANGE] Node 4: I am backup for v=2 (primary=n2), handling as backup
+[21:59:35] [VC-RECV] Node 4: VC from n7 for v=2 n=0 C=no P_count=0
+[21:59:35] [VC-RECV] Node 4: VC from n5 for v=2 n=0 C=no P_count=0
+[21:59:35] [VIEW-CHANGE] Node 4: I am backup for v=2 (primary=n2), handling as backup
+[21:59:35] [BACKUP] Node 4: Stored ViewChange from n6 for v=2 (total=1)
+[21:59:35] [VIEW-CHANGE] Node 4: I am backup for v=2 (primary=n2), handling as backup
+[21:59:35] [VIEW-CHANGE] Node 4: I am backup for v=2 (primary=n2), handling as backup
+[21:59:35] [BACKUP] Node 4: Checking f+1 rule - have 1 ViewChanges for views > 1
+[21:59:35] [BACKUP] Node 4: Need 4 more ViewChanges for v=2 (have 1/5)
+[21:59:35] [BACKUP] Node 4: Stored ViewChange from n3 for v=2 (total=2)
+[21:59:35] [BACKUP] Node 4: Checking f+1 rule - have 2 ViewChanges for views > 1
+[21:59:35] [BACKUP] Node 4: Need 3 more ViewChanges for v=2 (have 2/5)
+[21:59:35] [DBG-Reply] Node 4: NodeService.ViewChange -> 127.0.0.1:8005 reply=ok
+[21:59:35] [BACKUP] Node 4: Stored ViewChange from n7 for v=2 (total=3)
+[21:59:35] [BACKUP] Node 4: Checking f+1 rule - have 3 ViewChanges for views > 1
+[21:59:35] [BACKUP] Node 4: ViewChange already initiated for v=2, ignoring f+1 rule
+[21:59:35] [BACKUP] Node 4: Need 2 more ViewChanges for v=2 (have 3/5)
+[21:59:35] [DBG-Reply] Node 4: NodeService.ViewChange -> 127.0.0.1:8007 reply=ok
+[21:59:35] [BACKUP] Node 4: Stored ViewChange from n5 for v=2 (total=4)
+[21:59:35] [DBG-Reply] Node 4: NodeService.ViewChange -> 127.0.0.1:8006 reply=ok
+[21:59:35] [BACKUP] Node 4: Checking f+1 rule - have 4 ViewChanges for views > 1
+[21:59:35] [DBG-Reply] Node 4: NodeService.ViewChange -> 127.0.0.1:8003 reply=ok
+[21:59:35] [BACKUP] Node 4: ViewChange already initiated for v=2, ignoring f+1 rule
+[21:59:35] [BACKUP] Node 4: ViewChanges received for v=2 (4/5), starting NEW-VIEW timer
+[21:59:35] [TIMER] Node 4: Starting NEW-VIEW wait timer for v=2 (timeout=3s, multiplier=1)
+[21:59:38] [TIMER] Node 4: NEW-VIEW timer EXPIRED for v=2! No NEW-VIEW received, escalating to v=3
+[21:59:38] [TIMER] Node 4: Timeout multiplier increased to 2, triggering view change to v=3
+[21:59:38] [TRIGGER] Node 4: TRIGGERING ViewChange v=1->3
+[21:59:38] [TRIGGER] Node 4: Collected checkpoint n=0, prepared sets=0
+[21:59:38] [VC-TRIGGER] Node 4: VC from n4 for v=3 n=0 C=no P_count=0
+[21:59:38] [TRIGGER] Node 4: Broadcasting ViewChange v=1->3 to all nodes
+[21:59:38] Node 4: Entering VIEW CHANGE mode
+[21:59:38] [DBG-Send] Node 4: dialing n1 for NodeService.ViewChange
+[21:59:38] [DBG-Send] Node 4: dialing n2 for NodeService.ViewChange
+[21:59:38] [DBG-Send] Node 4: dialing n3 for NodeService.ViewChange
+[21:59:38] [VIEW-CHANGE] Node 4: Received ViewChange from n3 for v=3 (current_view=1)
+[21:59:38] [DBG-Send] Node 4: dialing n5 for NodeService.ViewChange
+[21:59:38] [VIEW-CHANGE] Node 4: Received ViewChange from n6 for v=3 (current_view=1)
+[21:59:38] [VIEW-CHANGE] Node 4: Signature verified for ViewChange from n3 v=3
+[21:59:38] [VIEW-CHANGE] Node 4: Received ViewChange from n5 for v=3 (current_view=1)
+[21:59:38] [DBG-Reply] Node 4: NodeService.ViewChange -> 127.0.0.1:8001 reply=node_failed
+[21:59:38] [DBG-Send] Node 4: dialing n6 for NodeService.ViewChange
+[21:59:38] [DBG-Reply] Node 4: NodeService.ViewChange -> 127.0.0.1:8002 reply=node_failed
+[21:59:38] [VIEW-CHANGE] Node 4: Signature verified for ViewChange from n6 v=3
+[21:59:38] [VC-RECV] Node 4: VC from n3 for v=3 n=0 C=no P_count=0
+[21:59:38] [VIEW-CHANGE] Node 4: Signature verified for ViewChange from n5 v=3
+[21:59:38] [DBG-Send] Node 4: dialing n7 for NodeService.ViewChange
+[21:59:38] [VC-RECV] Node 4: VC from n6 for v=3 n=0 C=no P_count=0
+[21:59:38] [VIEW-CHANGE] Node 4: I am backup for v=3 (primary=n3), handling as backup
+[21:59:38] [VC-RECV] Node 4: VC from n5 for v=3 n=0 C=no P_count=0
+[21:59:38] [TRIGGER] Node 4: Entering VIEW CHANGE mode for v=3
+[21:59:38] [VIEW-CHANGE] Node 4: Received ViewChange from n7 for v=3 (current_view=1)
+[21:59:38] [VIEW-CHANGE] Node 4: I am backup for v=3 (primary=n3), handling as backup
+[21:59:38] [BACKUP] Node 4: Stored ViewChange from n3 for v=3 (total=1)
+[21:59:38] [VIEW-CHANGE] Node 4: I am backup for v=3 (primary=n3), handling as backup
+[21:59:38] [VIEW-CHANGE] Node 4: Signature verified for ViewChange from n7 v=3
+[21:59:38] [BACKUP] Node 4: Checking f+1 rule - have 5 ViewChanges for views > 1
+[21:59:38] [VC-RECV] Node 4: VC from n7 for v=3 n=0 C=no P_count=0
+[21:59:38] [BACKUP] Node 4: ViewChange already initiated for v=2, ignoring f+1 rule
+[21:59:38] [VIEW-CHANGE] Node 4: I am backup for v=3 (primary=n3), handling as backup
+[21:59:38] [BACKUP] Node 4: Need 4 more ViewChanges for v=3 (have 1/5)
+[21:59:38] [BACKUP] Node 4: Stored ViewChange from n6 for v=3 (total=2)
+[21:59:38] [BACKUP] Node 4: Checking f+1 rule - have 6 ViewChanges for views > 1
+[21:59:38] [BACKUP] Node 4: ViewChange already initiated for v=2, ignoring f+1 rule
+[21:59:38] [BACKUP] Node 4: Need 3 more ViewChanges for v=3 (have 2/5)
+[21:59:38] [BACKUP] Node 4: Stored ViewChange from n5 for v=3 (total=3)
+[21:59:38] [BACKUP] Node 4: Checking f+1 rule - have 7 ViewChanges for views > 1
+[21:59:38] [BACKUP] Node 4: ViewChange already initiated for v=2, ignoring f+1 rule
+[21:59:38] [BACKUP] Node 4: Need 2 more ViewChanges for v=3 (have 3/5)
+[21:59:38] [BACKUP] Node 4: Stored ViewChange from n7 for v=3 (total=4)
+[21:59:38] [BACKUP] Node 4: Checking f+1 rule - have 8 ViewChanges for views > 1
+[21:59:38] [BACKUP] Node 4: ViewChange already initiated for v=2, ignoring f+1 rule
+[21:59:38] [BACKUP] Node 4: ViewChanges received for v=3 (4/5), starting NEW-VIEW timer
+[21:59:38] [DBG-Reply] Node 4: NodeService.ViewChange -> 127.0.0.1:8005 reply=ok
+[21:59:38] [TIMER] Node 4: Starting NEW-VIEW wait timer for v=3 (timeout=6s, multiplier=2)
+[21:59:38] [DBG-Reply] Node 4: NodeService.ViewChange -> 127.0.0.1:8006 reply=ok
+[21:59:38] [DBG-Reply] Node 4: NodeService.ViewChange -> 127.0.0.1:8007 reply=ok
+[21:59:38] [DBG-Reply] Node 4: NodeService.ViewChange -> 127.0.0.1:8003 reply=ok
+[21:59:38] [NEW-VIEW-RCV] Node 4: Received NEW-VIEW v=3 (current_view=1)
+[21:59:38] [NEW-VIEW-RCV] Node 4: Expected primary for v=3 is n3
+[21:59:38] [NEW-VIEW-RCV] Node 4: NEW-VIEW signature verified from n3
+[21:59:38] [NEW-VIEW-RCV] Node 4: Validating 4 ViewChange messages in V_set
+[21:59:38] [NEW-VIEW-RCV] Node 4: V_set validation PASSED
+[21:59:38] [NEW-VIEW-RCV] Node 4: Verifying O_set correctness (0 PrePrepares)
+[21:59:38] [NEW-VIEW-RCV] Node 4: O_set verification PASSED
+[21:59:38] [NV-RCV] Node 4: NEW-VIEW v=3 V_count=4 O_count=0
+[21:59:38] [NV-RCV]   V_set: [21:59:38] n5(v=3)[21:59:38] , [21:59:38] n6(v=3)[21:59:38] , [21:59:38] n4(v=3)[21:59:38] , [21:59:38] n7(v=3)[21:59:38] 
+[21:59:38] [NEW-VIEW-RCV] Node 4: NEW-VIEW ACCEPTED! Entering view 3
+[21:59:38] [ENTER-VIEW] Node 4: Updating view 1->3
+[21:59:38] [ENTER-VIEW] Node 4: Reset lastSeq to 0 based on new view state
+[21:59:38] [ENTER-VIEW] Node 4: Cleared 0 ViewChange messages and reset ViewChange tracking
+[21:59:38] [ENTER-VIEW] Node 4: Stopped view change timer
+[21:59:38] [ENTER-VIEW] Node 4: Successfully entered NEW VIEW v=3
+[21:59:38] [NEW-VIEW-RCV] Node 4: Broadcasting prepares for 0 PrePrepares in O_set
+[21:59:38] [NEW-VIEW-RCV] Node 4: Successfully entered view 3
+[22:00:04] Node 4: Received request (E->F amt=1 t=1)
+[22:00:04] Node 4: Received request (C->D amt=1 t=1)
+[22:00:04] Node 4: Received request (A->B amt=1 t=1)
+[22:00:04] Node 4: Received request (G->H amt=1 t=1)
+[22:00:04] Node 4: Forwarding client request to primary 3
+[22:00:04] Node 4: Forwarding client request to primary 3
+[22:00:04] Node 4: Forwarding client request to primary 3
+[22:00:04] Node 4: Forwarding client request to primary 3
+[22:00:04] Node 4: Received PrePrepare v=3 seq=1 (E->F amt=1 t=1)
+[22:00:04] Node 4: Added pending request (queue=1)
+[22:00:04] Node 4: Started request timer
+[22:00:04] [DBG-Send] Node 4: Sending Prepare_1 v=3 s=1 to primary
+[22:00:04] Node 4: Received PrePrepare v=3 seq=2 (C->D amt=1 t=1)
+[22:00:04] Node 4: Added pending request (queue=2)
+[22:00:04] [DBG-Send] Node 4: Sending Prepare_1 v=3 s=2 to primary
+[22:00:04] Node 4: Received PrePrepare v=3 seq=3 (A->B amt=1 t=1)
+[22:00:04] Node 4: Added pending request (queue=3)
+[22:00:04] [DBG-Send] Node 4: Sending Prepare_1 v=3 s=3 to primary
+[22:00:04] Node 4: Received PrePrepare v=3 seq=4 (G->H amt=1 t=1)
+[22:00:04] Node 4: Added pending request (queue=4)
+[22:00:04] [DBG-Send] Node 4: Sending Prepare_1 v=3 s=4 to primary
+[22:00:04] Node 4: Added pending request (queue=4)
+[22:00:04] Node 4: Added pending request (queue=4)
+[22:00:04] Node 4: Added pending request (queue=4)
+[22:00:04] Node 4: Added pending request (queue=4)
+[22:00:04] Node 4: Received Prepare_2 v=3 seq=1 (E->F amt=1 t=1)
+[22:00:04] Node 4: Sending Commit_1 v=3 seq=1 (E->F amt=1 t=1)
+[22:00:04] [DBG-Send] Node 4: Sending Commit_1 v=3 s=1 to primary
+[22:00:04] Node 4: Received Prepare_2 v=3 seq=2 (C->D amt=1 t=1)
+[22:00:04] Node 4: Sending Commit_1 v=3 seq=2 (C->D amt=1 t=1)
+[22:00:04] [DBG-Send] Node 4: Sending Commit_1 v=3 s=2 to primary
+[22:00:04] Node 4: Received Prepare_2 v=3 seq=3 (A->B amt=1 t=1)
+[22:00:04] Node 4: Sending Commit_1 v=3 seq=3 (A->B amt=1 t=1)
+[22:00:04] [DBG-Send] Node 4: Sending Commit_1 v=3 s=3 to primary
+[22:00:04] Node 4: Received Prepare_2 v=3 seq=4 (G->H amt=1 t=1)
+[22:00:04] Node 4: Sending Commit_1 v=3 seq=4 (G->H amt=1 t=1)
+[22:00:04] [DBG-Send] Node 4: Sending Commit_1 v=3 s=4 to primary
+[22:00:04] Node 4: Received Commit_2 v=3 seq=2 (C->D amt=1 t=1)
+[22:00:04] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=2
+[22:00:04] [DBG-Execute] Node 4: not executing seq=2 (LastExecuted=0). Waiting for gap to close.
+[22:00:04] Node 4: Received Commit_2 v=3 seq=1 (E->F amt=1 t=1)
+[22:00:04] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=1
+[22:00:04] Node 4: Received Commit_2 v=3 seq=3 (A->B amt=1 t=1)
+[22:00:04] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=3
+[22:00:04] Node 4: Transaction E->F 1 executed
+[22:00:04] Node 4: Executed seq=1 (E->F amt=1 t=1) result=true
+[22:00:04] Node 4: Removed executed request (queue=3)
+[22:00:04] Node 4: Restarted timer (3 pending)
+[22:00:04] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:00:04] [DBG-Execute] Node 4: not executing seq=1 (LastExecuted=1). Waiting for gap to close.
+[22:00:04] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=2
+[22:00:04] [DBG-Execute] Node 4: not executing seq=3 (LastExecuted=1). Waiting for gap to close.
+[22:00:04] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=3
+[22:00:04] Node 4: Transaction C->D 1 executed
+[22:00:04] Node 4: Executed seq=2 (C->D amt=1 t=1) result=true
+[22:00:04] Node 4: Received Commit_2 v=3 seq=4 (G->H amt=1 t=1)
+[22:00:04] Node 4: Removed executed request (queue=2)
+[22:00:04] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=4
+[22:00:05] Node 4: Restarted timer (2 pending)
+[22:00:05] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:00:05] [DBG-Execute] Node 4: not executing seq=2 (LastExecuted=2). Waiting for gap to close.
+[22:00:05] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=3
+[22:00:05] Node 4: Transaction A->B 1 executed
+[22:00:05] Node 4: Executed seq=3 (A->B amt=1 t=1) result=true
+[22:00:05] Node 4: Removed executed request (queue=1)
+[22:00:05] Node 4: Restarted timer (1 pending)
+[22:00:05] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:00:05] [DBG-Execute] Node 4: not executing seq=3 (LastExecuted=3). Waiting for gap to close.
+[22:00:05] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=4
+[22:00:05] Node 4: Transaction G->H 1 executed
+[22:00:05] Node 4: Executed seq=4 (G->H amt=1 t=1) result=true
+[22:00:05] Node 4: Removed executed request (queue=0)
+[22:00:05] Node 4: Stopped timer - no pending requests
+[22:00:05] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:00:05] [DBG-Execute] Node 4: not executing seq=4 (LastExecuted=4). Waiting for gap to close.
+[22:00:05] [DBG-Execute] Node 4: not executing seq=3 (LastExecuted=4). Waiting for gap to close.
+[22:00:05] [DBG-Execute] Node 4: not executing seq=4 (LastExecuted=4). Waiting for gap to close.
+[22:09:07] Node 4: Database initialized
+[22:09:07] Node 4: State flushed
+[22:09:07] Node 4: Status changed to LIVE
+[22:09:07] Node 4: Status changed to NON-BYZANTINE
+[22:09:07] Node 4: Received PrePrepare v=1 seq=1 (C->D amt=1 t=1)
+[22:09:07] Node 4: Added pending request (queue=1)
+[22:09:07] Node 4: Started request timer
+[22:09:07] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=1 to primary
+[22:09:07] Node 4: Received PrePrepare v=1 seq=2 (D->E amt=1 t=1)
+[22:09:07] Node 4: Added pending request (queue=2)
+[22:09:07] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=2 to primary
+[22:09:07] Node 4: Received PrePrepare v=1 seq=3 (A->B amt=1 t=1)
+[22:09:07] Node 4: Added pending request (queue=3)
+[22:09:07] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=3 to primary
+[22:09:07] Node 4: Received Prepare_2 v=1 seq=2 (D->E amt=1 t=1)
+[22:09:07] Node 4: Received Prepare_2 v=1 seq=1 (C->D amt=1 t=1)
+[22:09:07] Node 4: Sending Commit_1 v=1 seq=2 (D->E amt=1 t=1)
+[22:09:07] Node 4: Sending Commit_1 v=1 seq=1 (C->D amt=1 t=1)
+[22:09:07] [DBG-Send] Node 4: Sending Commit_1 v=1 s=2 to primary
+[22:09:07] [DBG-Send] Node 4: Sending Commit_1 v=1 s=1 to primary
+[22:09:07] Node 4: Received PrePrepare v=1 seq=4 (B->C amt=1 t=1)
+[22:09:07] Node 4: Added pending request (queue=4)
+[22:09:07] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=4 to primary
+[22:09:07] Node 4: Received PrePrepare v=1 seq=5 (F->G amt=1 t=1)
+[22:09:07] Node 4: Added pending request (queue=5)
+[22:09:07] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=5 to primary
+[22:09:08] Node 4: Received Prepare_2 v=1 seq=3 (A->B amt=1 t=1)
+[22:09:08] Node 4: Sending Commit_1 v=1 seq=3 (A->B amt=1 t=1)
+[22:09:08] [DBG-Send] Node 4: Sending Commit_1 v=1 s=3 to primary
+[22:09:08] Node 4: Received Prepare_2 v=1 seq=4 (B->C amt=1 t=1)
+[22:09:08] Node 4: Sending Commit_1 v=1 seq=4 (B->C amt=1 t=1)
+[22:09:08] [DBG-Send] Node 4: Sending Commit_1 v=1 s=4 to primary
+[22:09:08] Node 4: Received PrePrepare v=1 seq=6 (G->H amt=1 t=1)
+[22:09:08] Node 4: Added pending request (queue=6)
+[22:09:08] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=6 to primary
+[22:09:08] Node 4: Received PrePrepare v=1 seq=7 (J->A amt=2 t=1)
+[22:09:08] Node 4: Added pending request (queue=7)
+[22:09:08] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=7 to primary
+[22:09:08] Node 4: Received Prepare_2 v=1 seq=5 (F->G amt=1 t=1)
+[22:09:08] Node 4: Sending Commit_1 v=1 seq=5 (F->G amt=1 t=1)
+[22:09:08] [DBG-Send] Node 4: Sending Commit_1 v=1 s=5 to primary
+[22:09:08] Node 4: Received Prepare_2 v=1 seq=6 (G->H amt=1 t=1)
+[22:09:08] Node 4: Sending Commit_1 v=1 seq=6 (G->H amt=1 t=1)
+[22:09:08] [DBG-Send] Node 4: Sending Commit_1 v=1 s=6 to primary
+[22:09:08] Node 4: Received PrePrepare v=1 seq=8 (E->F amt=1 t=1)
+[22:09:08] Node 4: Added pending request (queue=8)
+[22:09:08] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=8 to primary
+[22:09:08] Node 4: Received PrePrepare v=1 seq=9 (I->J amt=2 t=1)
+[22:09:08] Node 4: Added pending request (queue=9)
+[22:09:08] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=9 to primary
+[22:09:08] Node 4: Received Prepare_2 v=1 seq=7 (J->A amt=2 t=1)
+[22:09:08] Node 4: Sending Commit_1 v=1 seq=7 (J->A amt=2 t=1)
+[22:09:08] [DBG-Send] Node 4: Sending Commit_1 v=1 s=7 to primary
+[22:09:08] Node 4: Received Prepare_2 v=1 seq=8 (E->F amt=1 t=1)
+[22:09:08] Node 4: Sending Commit_1 v=1 seq=8 (E->F amt=1 t=1)
+[22:09:08] [DBG-Send] Node 4: Sending Commit_1 v=1 s=8 to primary
+[22:09:08] Node 4: Received PrePrepare v=1 seq=10 (H->I amt=1 t=1)
+[22:09:08] Node 4: Added pending request (queue=10)
+[22:09:08] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=10 to primary
+[22:09:08] Node 4: Received Commit_2 v=1 seq=2 (D->E amt=1 t=1)
+[22:09:08] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=2
+[22:09:08] [DBG-Execute] Node 4: not executing seq=2 (LastExecuted=0). Waiting for gap to close.
+[22:09:08] Node 4: Received Prepare_2 v=1 seq=9 (I->J amt=2 t=1)
+[22:09:08] Node 4: Sending Commit_1 v=1 seq=9 (I->J amt=2 t=1)
+[22:09:08] [DBG-Send] Node 4: Sending Commit_1 v=1 s=9 to primary
+[22:09:08] Node 4: Received Prepare_2 v=1 seq=10 (H->I amt=1 t=1)
+[22:09:08] Node 4: Sending Commit_1 v=1 seq=10 (H->I amt=1 t=1)
+[22:09:08] [DBG-Send] Node 4: Sending Commit_1 v=1 s=10 to primary
+[22:09:08] Node 4: Received Commit_2 v=1 seq=1 (C->D amt=1 t=1)
+[22:09:08] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=1
+[22:09:08] Node 4: Transaction C->D 1 executed
+[22:09:08] Node 4: Executed seq=1 (C->D amt=1 t=1) result=true
+[22:09:08] Node 4: Removed executed request (queue=9)
+[22:09:08] Node 4: Restarted timer (9 pending)
+[22:09:08] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:08] [DBG-Execute] Node 4: not executing seq=1 (LastExecuted=1). Waiting for gap to close.
+[22:09:08] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=2
+[22:09:08] Node 4: Transaction D->E 1 executed
+[22:09:08] Node 4: Executed seq=2 (D->E amt=1 t=1) result=true
+[22:09:08] Node 4: Removed executed request (queue=8)
+[22:09:08] Node 4: Restarted timer (8 pending)
+[22:09:08] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:08] Node 4: Received Commit_2 v=1 seq=3 (A->B amt=1 t=1)
+[22:09:08] [DBG-Execute] Node 4: not executing seq=2 (LastExecuted=2). Waiting for gap to close.
+[22:09:08] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=3
+[22:09:08] Node 4: Received request (D->E amt=1 t=2)
+[22:09:08] Node 4: Forwarding client request to primary 1
+[22:09:08] Node 4: Transaction A->B 1 executed
+[22:09:08] Node 4: Executed seq=3 (A->B amt=1 t=1) result=true
+[22:09:08] Node 4: Removed executed request (queue=7)
+[22:09:08] Node 4: Restarted timer (7 pending)
+[22:09:08] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:08] [DBG-Execute] Node 4: not executing seq=3 (LastExecuted=3). Waiting for gap to close.
+[22:09:08] Node 4: Received Commit_2 v=1 seq=4 (B->C amt=1 t=1)
+[22:09:08] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=4
+[22:09:08] Node 4: Transaction B->C 1 executed
+[22:09:08] Node 4: Executed seq=4 (B->C amt=1 t=1) result=true
+[22:09:08] Node 4: Removed executed request (queue=6)
+[22:09:08] Node 4: Restarted timer (6 pending)
+[22:09:08] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:08] [DBG-Execute] Node 4: not executing seq=4 (LastExecuted=4). Waiting for gap to close.
+[22:09:08] Node 4: Received Commit_2 v=1 seq=5 (F->G amt=1 t=1)
+[22:09:08] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=5
+[22:09:08] Node 4: Transaction F->G 1 executed
+[22:09:08] Node 4: Executed seq=5 (F->G amt=1 t=1) result=true
+[22:09:08] Node 4: Removed executed request (queue=5)
+[22:09:08] Node 4: Restarted timer (5 pending)
+[22:09:08] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:08] [DBG-Execute] Node 4: not executing seq=5 (LastExecuted=5). Waiting for gap to close.
+[22:09:08] Node 4: Received Commit_2 v=1 seq=6 (G->H amt=1 t=1)
+[22:09:08] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=6
+[22:09:08] Node 4: Transaction G->H 1 executed
+[22:09:08] Node 4: Executed seq=6 (G->H amt=1 t=1) result=true
+[22:09:08] Node 4: Removed executed request (queue=4)
+[22:09:08] Node 4: Restarted timer (4 pending)
+[22:09:08] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:08] [DBG-Execute] Node 4: not executing seq=6 (LastExecuted=6). Waiting for gap to close.
+[22:09:08] Node 4: Received Commit_2 v=1 seq=7 (J->A amt=2 t=1)
+[22:09:08] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=7
+[22:09:08] Node 4: Transaction J->A 2 executed
+[22:09:08] Node 4: Executed seq=7 (J->A amt=2 t=1) result=true
+[22:09:08] Node 4: Removed executed request (queue=3)
+[22:09:08] Node 4: Restarted timer (3 pending)
+[22:09:08] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:08] [DBG-Execute] Node 4: not executing seq=7 (LastExecuted=7). Waiting for gap to close.
+[22:09:08] Node 4: Received Commit_2 v=1 seq=8 (E->F amt=1 t=1)
+[22:09:08] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=8
+[22:09:08] Node 4: Transaction E->F 1 executed
+[22:09:08] Node 4: Executed seq=8 (E->F amt=1 t=1) result=true
+[22:09:08] Node 4: Removed executed request (queue=2)
+[22:09:08] Node 4: Restarted timer (2 pending)
+[22:09:08] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:08] [DBG-Execute] Node 4: not executing seq=8 (LastExecuted=8). Waiting for gap to close.
+[22:09:08] Node 4: Received request (E->F amt=1 t=2)
+[22:09:08] Node 4: Forwarding client request to primary 1
+[22:09:08] Node 4: Received Commit_2 v=1 seq=9 (I->J amt=2 t=1)
+[22:09:08] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=9
+[22:09:09] Node 4: Transaction I->J 2 executed
+[22:09:09] Node 4: Executed seq=9 (I->J amt=2 t=1) result=true
+[22:09:09] Node 4: Removed executed request (queue=1)
+[22:09:09] Node 4: Restarted timer (1 pending)
+[22:09:09] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:09] [DBG-Execute] Node 4: not executing seq=9 (LastExecuted=9). Waiting for gap to close.
+[22:09:09] Node 4: Received checkpoint seq=10
+[22:09:09] Node 4: Received Commit_2 v=1 seq=10 (H->I amt=1 t=1)
+[22:09:09] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=10
+[22:09:09] Node 4: Added pending request (queue=2)
+[22:09:09] Node 4: Transaction H->I 1 executed
+[22:09:09] Node 4: Executed seq=10 (H->I amt=1 t=1) result=true
+[22:09:09] Node 4: Removed executed request (queue=1)
+[22:09:09] Node 4: Restarted timer (1 pending)
+[22:09:09] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:09] Node 4: Received checkpoint seq=10
+[22:09:09] Node 4: Creating checkpoint seq=10
+[22:09:09] [DBG-Send] Node 4: dialing n1 for NodeService.Checkpoint
+[22:09:09] [DBG-Send] Node 4: dialing n2 for NodeService.Checkpoint
+[22:09:09] [DBG-Send] Node 4: dialing n3 for NodeService.Checkpoint
+[22:09:09] [DBG-Send] Node 4: dialing n5 for NodeService.Checkpoint
+[22:09:09] [DBG-Send] Node 4: dialing n6 for NodeService.Checkpoint
+[22:09:09] Node 4: Received checkpoint seq=10
+[22:09:09] [DBG-Send] Node 4: dialing n7 for NodeService.Checkpoint
+[22:09:09] Node 4: Received checkpoint seq=10
+[22:09:09] [DBG-Reply] Node 4: NodeService.Checkpoint -> 127.0.0.1:8003 reply=ok
+[22:09:09] [DBG-Reply] Node 4: NodeService.Checkpoint -> 127.0.0.1:8002 reply=ok
+[22:09:09] [Node 4] RPC call error to 127.0.0.1:8005 for NodeService.Checkpoint: insufficient signatures: have 4, need 5
+[22:09:09] [DBG-Execute] Node 4: not executing seq=10 (LastExecuted=10). Waiting for gap to close.
+[22:09:09] [Node 4] failed to dial 127.0.0.1:8007 for NodeService.Checkpoint: dial tcp 127.0.0.1:8007: connectex: No connection could be made because the target machine actively refused it.
+[22:09:09] [Node 4] failed to create TSS Checkpoint signature: insufficient signatures: have 4, need 5
+[22:09:09] Node 4: Received PrePrepare v=1 seq=11 (D->E amt=1 t=2)
+[22:09:09] [Node 4] RPC call error to 127.0.0.1:8006 for NodeService.Checkpoint: insufficient signatures: have 4, need 5
+[22:09:09] Node 4: Received checkpoint seq=10
+[22:09:09] Node 4: Added pending request (queue=1)
+[22:09:09] Node 4: Created threshold checkpoint from 5 nodes seq=10
+[22:09:09] [Node 4] RPC call error to 127.0.0.1:8001 for NodeService.Checkpoint: insufficient signatures: have 4, need 5
+[22:09:09] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=11 to primary
+[22:09:09] Node 4: Checkpoint stable seq=10
+[22:09:09] Node 4: Received PrePrepare v=1 seq=12 (C->D amt=1 t=2)
+[22:09:09] Node 4: Garbage collection completed, watermark=10, entries marked as checkpointed: 11
+[22:09:09] Node 4: Added pending request (queue=2)
+[22:09:09] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=12 to primary
+[22:09:09] Node 4: Received PrePrepare v=1 seq=13 (A->B amt=1 t=2)
+[22:09:09] Node 4: Added pending request (queue=3)
+[22:09:09] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=13 to primary
+[22:09:09] Node 4: Received Prepare_2 v=1 seq=11 (D->E amt=1 t=2)
+[22:09:09] Node 4: Sending Commit_1 v=1 seq=11 (D->E amt=1 t=2)
+[22:09:09] [DBG-Send] Node 4: Sending Commit_1 v=1 s=11 to primary
+[22:09:09] Node 4: Received Prepare_2 v=1 seq=12 (C->D amt=1 t=2)
+[22:09:09] Node 4: Sending Commit_1 v=1 seq=12 (C->D amt=1 t=2)
+[22:09:09] [DBG-Send] Node 4: Sending Commit_1 v=1 s=12 to primary
+[22:09:09] Node 4: Received PrePrepare v=1 seq=14 (B->C amt=1 t=2)
+[22:09:09] Node 4: Added pending request (queue=4)
+[22:09:09] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=14 to primary
+[22:09:09] Node 4: Received PrePrepare v=1 seq=15 (F->G amt=1 t=2)
+[22:09:09] Node 4: Added pending request (queue=5)
+[22:09:09] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=15 to primary
+[22:09:09] Node 4: Received Prepare_2 v=1 seq=13 (A->B amt=1 t=2)
+[22:09:09] Node 4: Sending Commit_1 v=1 seq=13 (A->B amt=1 t=2)
+[22:09:09] [DBG-Send] Node 4: Sending Commit_1 v=1 s=13 to primary
+[22:09:09] Node 4: Received Prepare_2 v=1 seq=14 (B->C amt=1 t=2)
+[22:09:09] Node 4: Sending Commit_1 v=1 seq=14 (B->C amt=1 t=2)
+[22:09:09] [DBG-Send] Node 4: Sending Commit_1 v=1 s=14 to primary
+[22:09:09] Node 4: Received PrePrepare v=1 seq=16 (G->H amt=2 t=2)
+[22:09:09] Node 4: Added pending request (queue=6)
+[22:09:09] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=16 to primary
+[22:09:09] Node 4: Received PrePrepare v=1 seq=17 (J->A amt=1 t=2)
+[22:09:09] Node 4: Added pending request (queue=7)
+[22:09:09] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=17 to primary
+[22:09:09] Node 4: Received Prepare_2 v=1 seq=15 (F->G amt=1 t=2)
+[22:09:09] Node 4: Sending Commit_1 v=1 seq=15 (F->G amt=1 t=2)
+[22:09:09] [DBG-Send] Node 4: Sending Commit_1 v=1 s=15 to primary
+[22:09:09] Node 4: Received Prepare_2 v=1 seq=16 (G->H amt=2 t=2)
+[22:09:09] Node 4: Sending Commit_1 v=1 seq=16 (G->H amt=2 t=2)
+[22:09:09] [DBG-Send] Node 4: Sending Commit_1 v=1 s=16 to primary
+[22:09:09] Node 4: Received PrePrepare v=1 seq=18 (E->F amt=1 t=2)
+[22:09:09] Node 4: Added pending request (queue=8)
+[22:09:09] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=18 to primary
+[22:09:09] Node 4: Added pending request (queue=8)
+[22:09:09] Node 4: Received PrePrepare v=1 seq=19 (I->J amt=1 t=2)
+[22:09:09] Node 4: Added pending request (queue=9)
+[22:09:09] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=19 to primary
+[22:09:09] Node 4: Received Prepare_2 v=1 seq=17 (J->A amt=1 t=2)
+[22:09:09] Node 4: Sending Commit_1 v=1 seq=17 (J->A amt=1 t=2)
+[22:09:09] [DBG-Send] Node 4: Sending Commit_1 v=1 s=17 to primary
+[22:09:09] Node 4: Received Prepare_2 v=1 seq=18 (E->F amt=1 t=2)
+[22:09:09] Node 4: Sending Commit_1 v=1 seq=18 (E->F amt=1 t=2)
+[22:09:09] [DBG-Send] Node 4: Sending Commit_1 v=1 s=18 to primary
+[22:09:09] Node 4: Received PrePrepare v=1 seq=20 (H->I amt=2 t=2)
+[22:09:09] Node 4: Added pending request (queue=10)
+[22:09:09] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=20 to primary
+[22:09:09] Node 4: Received PrePrepare v=1 seq=21 (D->E amt=1 t=3)
+[22:09:09] Node 4: Added pending request (queue=11)
+[22:09:09] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=21 to primary
+[22:09:09] Node 4: Received Prepare_2 v=1 seq=19 (I->J amt=1 t=2)
+[22:09:09] Node 4: Sending Commit_1 v=1 seq=19 (I->J amt=1 t=2)
+[22:09:09] [DBG-Send] Node 4: Sending Commit_1 v=1 s=19 to primary
+[22:09:09] Node 4: Received Prepare_2 v=1 seq=20 (H->I amt=2 t=2)
+[22:09:09] Node 4: Sending Commit_1 v=1 seq=20 (H->I amt=2 t=2)
+[22:09:09] [DBG-Send] Node 4: Sending Commit_1 v=1 s=20 to primary
+[22:09:09] Node 4: Received PrePrepare v=1 seq=22 (C->D amt=1 t=3)
+[22:09:09] Node 4: Added pending request (queue=12)
+[22:09:09] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=22 to primary
+[22:09:09] Node 4: Received PrePrepare v=1 seq=23 (A->B amt=1 t=3)
+[22:09:09] Node 4: Added pending request (queue=13)
+[22:09:09] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=23 to primary
+[22:09:09] Node 4: Received Prepare_2 v=1 seq=21 (D->E amt=1 t=3)
+[22:09:09] Node 4: Sending Commit_1 v=1 seq=21 (D->E amt=1 t=3)
+[22:09:09] [DBG-Send] Node 4: Sending Commit_1 v=1 s=21 to primary
+[22:09:09] Node 4: Received Prepare_2 v=1 seq=22 (C->D amt=1 t=3)
+[22:09:09] Node 4: Sending Commit_1 v=1 seq=22 (C->D amt=1 t=3)
+[22:09:09] [DBG-Send] Node 4: Sending Commit_1 v=1 s=22 to primary
+[22:09:09] Node 4: Received PrePrepare v=1 seq=24 (B->C amt=1 t=3)
+[22:09:09] Node 4: Added pending request (queue=14)
+[22:09:09] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=24 to primary
+[22:09:10] Node 4: Received Prepare_2 v=1 seq=23 (A->B amt=1 t=3)
+[22:09:10] Node 4: Sending Commit_1 v=1 seq=23 (A->B amt=1 t=3)
+[22:09:10] [DBG-Send] Node 4: Sending Commit_1 v=1 s=23 to primary
+[22:09:10] Node 4: Received Prepare_2 v=1 seq=24 (B->C amt=1 t=3)
+[22:09:10] Node 4: Sending Commit_1 v=1 seq=24 (B->C amt=1 t=3)
+[22:09:10] [DBG-Send] Node 4: Sending Commit_1 v=1 s=24 to primary
+[22:09:10] Node 4: Received Commit_2 v=1 seq=11 (D->E amt=1 t=2)
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=11
+[22:09:10] Node 4: Transaction D->E 1 executed
+[22:09:10] Node 4: Executed seq=11 (D->E amt=1 t=2) result=true
+[22:09:10] Node 4: Removed executed request (queue=13)
+[22:09:10] Node 4: Restarted timer (13 pending)
+[22:09:10] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:10] [DBG-Execute] Node 4: not executing seq=11 (LastExecuted=11). Waiting for gap to close.
+[22:09:10] Node 4: Received Commit_2 v=1 seq=12 (C->D amt=1 t=2)
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=12
+[22:09:10] Node 4: Received PrePrepare v=1 seq=25 (F->G amt=2 t=3)
+[22:09:10] Node 4: Added pending request (queue=14)
+[22:09:10] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=25 to primary
+[22:09:10] Node 4: Transaction C->D 1 executed
+[22:09:10] Node 4: Executed seq=12 (C->D amt=1 t=2) result=true
+[22:09:10] Node 4: Removed executed request (queue=13)
+[22:09:10] Node 4: Restarted timer (13 pending)
+[22:09:10] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:10] [DBG-Execute] Node 4: not executing seq=12 (LastExecuted=12). Waiting for gap to close.
+[22:09:10] Node 4: Received Commit_2 v=1 seq=13 (A->B amt=1 t=2)
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=13
+[22:09:10] Node 4: Received Prepare_2 v=1 seq=25 (F->G amt=2 t=3)
+[22:09:10] Node 4: Sending Commit_1 v=1 seq=25 (F->G amt=2 t=3)
+[22:09:10] [DBG-Send] Node 4: Sending Commit_1 v=1 s=25 to primary
+[22:09:10] Node 4: Transaction A->B 1 executed
+[22:09:10] Node 4: Executed seq=13 (A->B amt=1 t=2) result=true
+[22:09:10] Node 4: Removed executed request (queue=12)
+[22:09:10] Node 4: Restarted timer (12 pending)
+[22:09:10] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:10] [DBG-Execute] Node 4: not executing seq=13 (LastExecuted=13). Waiting for gap to close.
+[22:09:10] Node 4: Received request (A->B amt=1 t=4)
+[22:09:10] Node 4: Forwarding client request to primary 1
+[22:09:10] Node 4: Received Commit_2 v=1 seq=14 (B->C amt=1 t=2)
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=14
+[22:09:10] Node 4: Transaction B->C 1 executed
+[22:09:10] Node 4: Received Commit_2 v=1 seq=16 (G->H amt=2 t=2)
+[22:09:10] Node 4: Executed seq=14 (B->C amt=1 t=2) result=true
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=16
+[22:09:10] Node 4: Removed executed request (queue=11)
+[22:09:10] Node 4: Restarted timer (11 pending)
+[22:09:10] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:10] [DBG-Execute] Node 4: not executing seq=14 (LastExecuted=14). Waiting for gap to close.
+[22:09:10] Node 4: Received PrePrepare v=1 seq=26 (E->F amt=2 t=3)
+[22:09:10] Node 4: Added pending request (queue=12)
+[22:09:10] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=26 to primary
+[22:09:10] [DBG-Execute] Node 4: not executing seq=16 (LastExecuted=14). Waiting for gap to close.
+[22:09:10] Node 4: Received Commit_2 v=1 seq=15 (F->G amt=1 t=2)
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=15
+[22:09:10] Node 4: Received Prepare_2 v=1 seq=26 (E->F amt=2 t=3)
+[22:09:10] Node 4: Sending Commit_1 v=1 seq=26 (E->F amt=2 t=3)
+[22:09:10] [DBG-Send] Node 4: Sending Commit_1 v=1 s=26 to primary
+[22:09:10] Node 4: Transaction F->G 1 executed
+[22:09:10] Node 4: Executed seq=15 (F->G amt=1 t=2) result=true
+[22:09:10] Node 4: Removed executed request (queue=11)
+[22:09:10] Node 4: Restarted timer (11 pending)
+[22:09:10] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:10] [DBG-Execute] Node 4: not executing seq=15 (LastExecuted=15). Waiting for gap to close.
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=16
+[22:09:10] Node 4: Transaction G->H 2 executed
+[22:09:10] Node 4: Executed seq=16 (G->H amt=2 t=2) result=true
+[22:09:10] Node 4: Removed executed request (queue=10)
+[22:09:10] Node 4: Restarted timer (10 pending)
+[22:09:10] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:10] [DBG-Execute] Node 4: not executing seq=16 (LastExecuted=16). Waiting for gap to close.
+[22:09:10] Node 4: Received Commit_2 v=1 seq=17 (J->A amt=1 t=2)
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=17
+[22:09:10] Node 4: Transaction J->A 1 executed
+[22:09:10] Node 4: Executed seq=17 (J->A amt=1 t=2) result=true
+[22:09:10] Node 4: Removed executed request (queue=9)
+[22:09:10] Node 4: Restarted timer (9 pending)
+[22:09:10] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:10] [DBG-Execute] Node 4: not executing seq=17 (LastExecuted=17). Waiting for gap to close.
+[22:09:10] Node 4: Received Commit_2 v=1 seq=18 (E->F amt=1 t=2)
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=18
+[22:09:10] Node 4: Received Commit_2 v=1 seq=20 (H->I amt=2 t=2)
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=20
+[22:09:10] Node 4: Transaction E->F 1 executed
+[22:09:10] Node 4: Executed seq=18 (E->F amt=1 t=2) result=true
+[22:09:10] Node 4: Removed executed request (queue=8)
+[22:09:10] Node 4: Restarted timer (8 pending)
+[22:09:10] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:10] [DBG-Execute] Node 4: not executing seq=18 (LastExecuted=18). Waiting for gap to close.
+[22:09:10] [DBG-Execute] Node 4: not executing seq=20 (LastExecuted=18). Waiting for gap to close.
+[22:09:10] Node 4: Received Commit_2 v=1 seq=19 (I->J amt=1 t=2)
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=19
+[22:09:10] Node 4: Received checkpoint seq=20
+[22:09:10] Node 4: Transaction I->J 1 executed
+[22:09:10] Node 4: Executed seq=19 (I->J amt=1 t=2) result=true
+[22:09:10] Node 4: Removed executed request (queue=7)
+[22:09:10] Node 4: Restarted timer (7 pending)
+[22:09:10] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:10] [DBG-Execute] Node 4: not executing seq=19 (LastExecuted=19). Waiting for gap to close.
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=20
+[22:09:10] Node 4: Transaction H->I 2 executed
+[22:09:10] Node 4: Executed seq=20 (H->I amt=2 t=2) result=true
+[22:09:10] Node 4: Removed executed request (queue=6)
+[22:09:10] Node 4: Restarted timer (6 pending)
+[22:09:10] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:10] Node 4: Received checkpoint seq=20
+[22:09:10] Node 4: Creating checkpoint seq=20
+[22:09:10] [DBG-Send] Node 4: dialing n1 for NodeService.Checkpoint
+[22:09:10] [DBG-Send] Node 4: dialing n2 for NodeService.Checkpoint
+[22:09:10] [DBG-Send] Node 4: dialing n3 for NodeService.Checkpoint
+[22:09:10] Node 4: Received request (H->I amt=1 t=3)
+[22:09:10] [DBG-Send] Node 4: dialing n5 for NodeService.Checkpoint
+[22:09:10] [DBG-Reply] Node 4: NodeService.Checkpoint -> 127.0.0.1:8001 reply=ok
+[22:09:10] Node 4: Forwarding client request to primary 1
+[22:09:10] [DBG-Reply] Node 4: NodeService.Checkpoint -> 127.0.0.1:8002 reply=ok
+[22:09:10] [DBG-Reply] Node 4: NodeService.Checkpoint -> 127.0.0.1:8003 reply=ok
+[22:09:10] [DBG-Send] Node 4: dialing n6 for NodeService.Checkpoint
+[22:09:10] Node 4: Received checkpoint seq=20
+[22:09:10] Node 4: Received checkpoint seq=20
+[22:09:10] [DBG-Send] Node 4: dialing n7 for NodeService.Checkpoint
+[22:09:10] [Node 4] RPC call error to 127.0.0.1:8005 for NodeService.Checkpoint: insufficient signatures: have 4, need 5
+[22:09:10] [Node 4] failed to create TSS Checkpoint signature: insufficient signatures: have 4, need 5
+[22:09:10] [DBG-Execute] Node 4: not executing seq=20 (LastExecuted=20). Waiting for gap to close.
+[22:09:10] [Node 4] RPC call error to 127.0.0.1:8006 for NodeService.Checkpoint: insufficient signatures: have 4, need 5
+[22:09:10] [Node 4] failed to dial 127.0.0.1:8007 for NodeService.Checkpoint: dial tcp 127.0.0.1:8007: connectex: No connection could be made because the target machine actively refused it.
+[22:09:10] Node 4: Received checkpoint seq=20
+[22:09:10] Node 4: Created threshold checkpoint from 5 nodes seq=20
+[22:09:10] Node 4: Received Commit_2 v=1 seq=21 (D->E amt=1 t=3)
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=21
+[22:09:10] Node 4: Checkpoint stable seq=20
+[22:09:10] Node 4: Garbage collection completed, watermark=20, entries marked as checkpointed: 22
+[22:09:10] Node 4: Transaction D->E 1 executed
+[22:09:10] Node 4: Executed seq=21 (D->E amt=1 t=3) result=true
+[22:09:10] Node 4: Removed executed request (queue=5)
+[22:09:10] Node 4: Restarted timer (5 pending)
+[22:09:10] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:10] [DBG-Execute] Node 4: not executing seq=21 (LastExecuted=21). Waiting for gap to close.
+[22:09:10] Node 4: Received Commit_2 v=1 seq=22 (C->D amt=1 t=3)
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=22
+[22:09:10] Node 4: Transaction C->D 1 executed
+[22:09:10] Node 4: Executed seq=22 (C->D amt=1 t=3) result=true
+[22:09:10] Node 4: Removed executed request (queue=4)
+[22:09:10] Node 4: Restarted timer (4 pending)
+[22:09:10] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:10] [DBG-Execute] Node 4: not executing seq=22 (LastExecuted=22). Waiting for gap to close.
+[22:09:10] Node 4: Received Commit_2 v=1 seq=23 (A->B amt=1 t=3)
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=23
+[22:09:10] Node 4: Transaction A->B 1 executed
+[22:09:10] Node 4: Executed seq=23 (A->B amt=1 t=3) result=true
+[22:09:10] Node 4: Removed executed request (queue=3)
+[22:09:10] Node 4: Restarted timer (3 pending)
+[22:09:10] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:10] [DBG-Execute] Node 4: not executing seq=23 (LastExecuted=23). Waiting for gap to close.
+[22:09:10] Node 4: Received Commit_2 v=1 seq=24 (B->C amt=1 t=3)
+[22:09:10] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=24
+[22:09:10] Node 4: Transaction B->C 1 executed
+[22:09:10] Node 4: Executed seq=24 (B->C amt=1 t=3) result=true
+[22:09:10] Node 4: Removed executed request (queue=2)
+[22:09:10] Node 4: Restarted timer (2 pending)
+[22:09:10] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:10] [DBG-Execute] Node 4: not executing seq=24 (LastExecuted=24). Waiting for gap to close.
+[22:09:10] Node 4: Received PrePrepare v=1 seq=27 (D->E amt=2 t=4)
+[22:09:10] Node 4: Added pending request (queue=3)
+[22:09:10] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=27 to primary
+[22:09:10] Node 4: Received PrePrepare v=1 seq=28 (C->D amt=2 t=4)
+[22:09:10] Node 4: Added pending request (queue=4)
+[22:09:10] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=28 to primary
+[22:09:10] Node 4: Received PrePrepare v=1 seq=29 (A->B amt=1 t=4)
+[22:09:10] Node 4: Added pending request (queue=5)
+[22:09:10] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=29 to primary
+[22:09:10] Node 4: Added pending request (queue=5)
+[22:09:11] Node 4: Received Prepare_2 v=1 seq=28 (C->D amt=2 t=4)
+[22:09:11] Node 4: Sending Commit_1 v=1 seq=28 (C->D amt=2 t=4)
+[22:09:11] [DBG-Send] Node 4: Sending Commit_1 v=1 s=28 to primary
+[22:09:11] Node 4: Received Prepare_2 v=1 seq=27 (D->E amt=2 t=4)
+[22:09:11] Node 4: Sending Commit_1 v=1 seq=27 (D->E amt=2 t=4)
+[22:09:11] [DBG-Send] Node 4: Sending Commit_1 v=1 s=27 to primary
+[22:09:11] Node 4: Received Commit_2 v=1 seq=25 (F->G amt=2 t=3)
+[22:09:11] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=25
+[22:09:11] Node 4: Received Prepare_2 v=1 seq=29 (A->B amt=1 t=4)
+[22:09:11] Node 4: Sending Commit_1 v=1 seq=29 (A->B amt=1 t=4)
+[22:09:11] [DBG-Send] Node 4: Sending Commit_1 v=1 s=29 to primary
+[22:09:11] Node 4: Transaction F->G 2 executed
+[22:09:11] Node 4: Executed seq=25 (F->G amt=2 t=3) result=true
+[22:09:11] Node 4: Removed executed request (queue=4)
+[22:09:11] Node 4: Restarted timer (4 pending)
+[22:09:11] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:11] [DBG-Execute] Node 4: not executing seq=25 (LastExecuted=25). Waiting for gap to close.
+[22:09:11] Node 4: Received PrePrepare v=1 seq=30 (B->C amt=1 t=4)
+[22:09:11] Node 4: Added pending request (queue=5)
+[22:09:11] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=30 to primary
+[22:09:11] Node 4: Received Commit_2 v=1 seq=26 (E->F amt=2 t=3)
+[22:09:11] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=26
+[22:09:11] Node 4: Received PrePrepare v=1 seq=31 (G->H amt=1 t=3)
+[22:09:11] Node 4: Added pending request (queue=6)
+[22:09:11] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=31 to primary
+[22:09:11] Node 4: Received Prepare_2 v=1 seq=30 (B->C amt=1 t=4)
+[22:09:11] Node 4: Sending Commit_1 v=1 seq=30 (B->C amt=1 t=4)
+[22:09:11] [DBG-Send] Node 4: Sending Commit_1 v=1 s=30 to primary
+[22:09:11] Node 4: Transaction E->F 2 executed
+[22:09:11] Node 4: Executed seq=26 (E->F amt=2 t=3) result=true
+[22:09:11] Node 4: Removed executed request (queue=5)
+[22:09:11] Node 4: Restarted timer (5 pending)
+[22:09:11] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:11] [DBG-Execute] Node 4: not executing seq=26 (LastExecuted=26). Waiting for gap to close.
+[22:09:11] Node 4: Received PrePrepare v=1 seq=32 (J->A amt=1 t=3)
+[22:09:11] Node 4: Added pending request (queue=6)
+[22:09:11] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=32 to primary
+[22:09:11] Node 4: Received PrePrepare v=1 seq=33 (I->J amt=1 t=3)
+[22:09:11] Node 4: Added pending request (queue=7)
+[22:09:11] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=33 to primary
+[22:09:11] Node 4: Received Prepare_2 v=1 seq=32 (J->A amt=1 t=3)
+[22:09:11] Node 4: Sending Commit_1 v=1 seq=32 (J->A amt=1 t=3)
+[22:09:11] [DBG-Send] Node 4: Sending Commit_1 v=1 s=32 to primary
+[22:09:11] Node 4: Received Prepare_2 v=1 seq=31 (G->H amt=1 t=3)
+[22:09:11] Node 4: Sending Commit_1 v=1 seq=31 (G->H amt=1 t=3)
+[22:09:11] [DBG-Send] Node 4: Sending Commit_1 v=1 s=31 to primary
+[22:09:11] Node 4: Received PrePrepare v=1 seq=34 (H->I amt=1 t=3)
+[22:09:11] Node 4: Added pending request (queue=8)
+[22:09:11] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=34 to primary
+[22:09:11] Node 4: Added pending request (queue=8)
+[22:09:11] Node 4: Received PrePrepare v=1 seq=35 (A->B amt=2 t=5)
+[22:09:11] Node 4: Added pending request (queue=9)
+[22:09:11] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=35 to primary
+[22:09:11] Node 4: Received Prepare_2 v=1 seq=33 (I->J amt=1 t=3)
+[22:09:11] Node 4: Sending Commit_1 v=1 seq=33 (I->J amt=1 t=3)
+[22:09:11] [DBG-Send] Node 4: Sending Commit_1 v=1 s=33 to primary
+[22:09:11] Node 4: Received Prepare_2 v=1 seq=34 (H->I amt=1 t=3)
+[22:09:11] Node 4: Sending Commit_1 v=1 seq=34 (H->I amt=1 t=3)
+[22:09:11] [DBG-Send] Node 4: Sending Commit_1 v=1 s=34 to primary
+[22:09:11] Node 4: Received Commit_2 v=1 seq=28 (C->D amt=2 t=4)
+[22:09:11] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=28
+[22:09:11] [DBG-Execute] Node 4: not executing seq=28 (LastExecuted=26). Waiting for gap to close.
+[22:09:11] Node 4: Received Prepare_2 v=1 seq=35 (A->B amt=2 t=5)
+[22:09:11] Node 4: Sending Commit_1 v=1 seq=35 (A->B amt=2 t=5)
+[22:09:11] [DBG-Send] Node 4: Sending Commit_1 v=1 s=35 to primary
+[22:09:11] Node 4: Received Commit_2 v=1 seq=27 (D->E amt=2 t=4)
+[22:09:11] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=27
+[22:09:11] Node 4: Transaction D->E 2 executed
+[22:09:11] Node 4: Executed seq=27 (D->E amt=2 t=4) result=true
+[22:09:11] Node 4: Removed executed request (queue=8)
+[22:09:11] Node 4: Restarted timer (8 pending)
+[22:09:11] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:11] [DBG-Execute] Node 4: not executing seq=27 (LastExecuted=27). Waiting for gap to close.
+[22:09:11] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=28
+[22:09:11] Node 4: Transaction C->D 2 executed
+[22:09:11] Node 4: Executed seq=28 (C->D amt=2 t=4) result=true
+[22:09:11] Node 4: Removed executed request (queue=7)
+[22:09:11] Node 4: Restarted timer (7 pending)
+[22:09:11] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:11] [DBG-Execute] Node 4: not executing seq=28 (LastExecuted=28). Waiting for gap to close.
+[22:09:11] Node 4: Received PrePrepare v=1 seq=36 (F->G amt=1 t=4)
+[22:09:11] Node 4: Added pending request (queue=8)
+[22:09:11] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=36 to primary
+[22:09:11] Node 4: Received PrePrepare v=1 seq=37 (B->C amt=2 t=5)
+[22:09:11] Node 4: Added pending request (queue=9)
+[22:09:11] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=37 to primary
+[22:09:11] Node 4: Received Commit_2 v=1 seq=29 (A->B amt=1 t=4)
+[22:09:11] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=29
+[22:09:11] Node 4: Transaction A->B 1 executed
+[22:09:11] Node 4: Executed seq=29 (A->B amt=1 t=4) result=true
+[22:09:11] Node 4: Removed executed request (queue=8)
+[22:09:11] Node 4: Restarted timer (8 pending)
+[22:09:11] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:11] [DBG-Execute] Node 4: not executing seq=29 (LastExecuted=29). Waiting for gap to close.
+[22:09:11] Node 4: Received Prepare_2 v=1 seq=36 (F->G amt=1 t=4)
+[22:09:11] Node 4: Received PrePrepare v=1 seq=38 (E->F amt=1 t=4)
+[22:09:11] Node 4: Sending Commit_1 v=1 seq=36 (F->G amt=1 t=4)
+[22:09:11] Node 4: Added pending request (queue=9)
+[22:09:11] [DBG-Send] Node 4: Sending Commit_1 v=1 s=36 to primary
+[22:09:11] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=38 to primary
+[22:09:11] Node 4: Received Prepare_2 v=1 seq=37 (B->C amt=2 t=5)
+[22:09:11] Node 4: Sending Commit_1 v=1 seq=37 (B->C amt=2 t=5)
+[22:09:11] [DBG-Send] Node 4: Sending Commit_1 v=1 s=37 to primary
+[22:09:11] Node 4: Received PrePrepare v=1 seq=39 (J->A amt=1 t=4)
+[22:09:11] Node 4: Added pending request (queue=10)
+[22:09:11] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=39 to primary
+[22:09:11] Node 4: Received Commit_2 v=1 seq=30 (B->C amt=1 t=4)
+[22:09:11] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=30
+[22:09:11] Node 4: Transaction B->C 1 executed
+[22:09:11] Node 4: Executed seq=30 (B->C amt=1 t=4) result=true
+[22:09:11] Node 4: Removed executed request (queue=9)
+[22:09:11] Node 4: Received checkpoint seq=30
+[22:09:11] Node 4: Restarted timer (9 pending)
+[22:09:11] Node 4: Received checkpoint seq=30
+[22:09:11] Node 4: Received Prepare_2 v=1 seq=39 (J->A amt=1 t=4)
+[22:09:11] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:11] Node 4: Received Prepare_2 v=1 seq=38 (E->F amt=1 t=4)
+[22:09:11] Node 4: Sending Commit_1 v=1 seq=39 (J->A amt=1 t=4)
+[22:09:11] Node 4: Sending Commit_1 v=1 seq=38 (E->F amt=1 t=4)
+[22:09:11] Node 4: Creating checkpoint seq=30
+[22:09:11] Node 4: Received checkpoint seq=30
+[22:09:11] [DBG-Send] Node 4: Sending Commit_1 v=1 s=39 to primary
+[22:09:11] [DBG-Send] Node 4: Sending Commit_1 v=1 s=38 to primary
+[22:09:11] [DBG-Send] Node 4: dialing n1 for NodeService.Checkpoint
+[22:09:11] [DBG-Send] Node 4: dialing n2 for NodeService.Checkpoint
+[22:09:11] [DBG-Send] Node 4: dialing n3 for NodeService.Checkpoint
+[22:09:11] Node 4: Received checkpoint seq=30
+[22:09:11] [DBG-Send] Node 4: dialing n5 for NodeService.Checkpoint
+[22:09:11] [Node 4] failed to create TSS Checkpoint signature: insufficient signatures: have 4, need 5
+[22:09:11] [DBG-Send] Node 4: dialing n6 for NodeService.Checkpoint
+[22:09:11] [Node 4] RPC call error to 127.0.0.1:8002 for NodeService.Checkpoint: insufficient signatures: have 4, need 5
+[22:09:11] [DBG-Send] Node 4: dialing n7 for NodeService.Checkpoint
+[22:09:12] [Node 4] RPC call error to 127.0.0.1:8003 for NodeService.Checkpoint: insufficient signatures: have 4, need 5
+[22:09:12] [DBG-Execute] Node 4: not executing seq=30 (LastExecuted=30). Waiting for gap to close.
+[22:09:12] [Node 4] failed to dial 127.0.0.1:8007 for NodeService.Checkpoint: dial tcp 127.0.0.1:8007: connectex: No connection could be made because the target machine actively refused it.
+[22:09:12] Node 4: Received PrePrepare v=1 seq=40 (I->J amt=1 t=4)
+[22:09:12] [DBG-Reply] Node 4: NodeService.Checkpoint -> 127.0.0.1:8005 reply=ok
+[22:09:12] Node 4: Added pending request (queue=10)
+[22:09:12] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=40 to primary
+[22:09:12] [Node 4] RPC call error to 127.0.0.1:8006 for NodeService.Checkpoint: insufficient signatures: have 4, need 5
+[22:09:12] Node 4: Received Commit_2 v=1 seq=32 (J->A amt=1 t=3)
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=32
+[22:09:12] [DBG-Execute] Node 4: not executing seq=32 (LastExecuted=30). Waiting for gap to close.
+[22:09:12] [DBG-Reply] Node 4: NodeService.Checkpoint -> 127.0.0.1:8001 reply=ok
+[22:09:12] Node 4: Received Commit_2 v=1 seq=31 (G->H amt=1 t=3)
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=31
+[22:09:12] Node 4: Transaction G->H 1 executed
+[22:09:12] Node 4: Executed seq=31 (G->H amt=1 t=3) result=true
+[22:09:12] Node 4: Removed executed request (queue=9)
+[22:09:12] Node 4: Restarted timer (9 pending)
+[22:09:12] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:12] Node 4: Received Commit_2 v=1 seq=34 (H->I amt=1 t=3)
+[22:09:12] [DBG-Execute] Node 4: not executing seq=31 (LastExecuted=31). Waiting for gap to close.
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=34
+[22:09:12] Node 4: Received request (G->H amt=1 t=4)
+[22:09:12] [DBG-Execute] Node 4: not executing seq=34 (LastExecuted=31). Waiting for gap to close.
+[22:09:12] Node 4: Received Commit_2 v=1 seq=33 (I->J amt=1 t=3)
+[22:09:12] Node 4: Forwarding client request to primary 1
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=33
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=32
+[22:09:12] [DBG-Execute] Node 4: not executing seq=33 (LastExecuted=31). Waiting for gap to close.
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=32
+[22:09:12] Node 4: Received Prepare_2 v=1 seq=40 (I->J amt=1 t=4)
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=33
+[22:09:12] Node 4: Sending Commit_1 v=1 seq=40 (I->J amt=1 t=4)
+[22:09:12] [DBG-Send] Node 4: Sending Commit_1 v=1 s=40 to primary
+[22:09:12] Node 4: Transaction J->A 1 executed
+[22:09:12] Node 4: Executed seq=32 (J->A amt=1 t=3) result=true
+[22:09:12] Node 4: Removed executed request (queue=8)
+[22:09:12] Node 4: Restarted timer (8 pending)
+[22:09:12] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:12] [DBG-Execute] Node 4: not executing seq=32 (LastExecuted=32). Waiting for gap to close.
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=33
+[22:09:12] [DBG-Execute] Node 4: not executing seq=32 (LastExecuted=32). Waiting for gap to close.
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=33
+[22:09:12] Node 4: Transaction I->J 1 executed
+[22:09:12] Node 4: Executed seq=33 (I->J amt=1 t=3) result=true
+[22:09:12] Node 4: Removed executed request (queue=7)
+[22:09:12] Node 4: Restarted timer (7 pending)
+[22:09:12] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:12] [DBG-Execute] Node 4: not executing seq=33 (LastExecuted=33). Waiting for gap to close.
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=34
+[22:09:12] [DBG-Execute] Node 4: not executing seq=33 (LastExecuted=33). Waiting for gap to close.
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=34
+[22:09:12] [DBG-Execute] Node 4: not executing seq=33 (LastExecuted=33). Waiting for gap to close.
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=34
+[22:09:12] Node 4: Transaction H->I 1 executed
+[22:09:12] Node 4: Executed seq=34 (H->I amt=1 t=3) result=true
+[22:09:12] Node 4: Removed executed request (queue=6)
+[22:09:12] Node 4: Restarted timer (6 pending)
+[22:09:12] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:12] [DBG-Execute] Node 4: not executing seq=34 (LastExecuted=34). Waiting for gap to close.
+[22:09:12] [DBG-Execute] Node 4: not executing seq=34 (LastExecuted=34). Waiting for gap to close.
+[22:09:12] [DBG-Execute] Node 4: not executing seq=34 (LastExecuted=34). Waiting for gap to close.
+[22:09:12] Node 4: Received Commit_2 v=1 seq=35 (A->B amt=2 t=5)
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=35
+[22:09:12] Node 4: Transaction A->B 2 executed
+[22:09:12] Node 4: Executed seq=35 (A->B amt=2 t=5) result=true
+[22:09:12] Node 4: Removed executed request (queue=5)
+[22:09:12] Node 4: Restarted timer (5 pending)
+[22:09:12] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:12] [DBG-Execute] Node 4: not executing seq=35 (LastExecuted=35). Waiting for gap to close.
+[22:09:12] Node 4: Received PrePrepare v=1 seq=41 (D->E amt=1 t=5)
+[22:09:12] Node 4: Added pending request (queue=6)
+[22:09:12] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=41 to primary
+[22:09:12] Node 4: Received PrePrepare v=1 seq=42 (C->D amt=1 t=5)
+[22:09:12] Node 4: Added pending request (queue=7)
+[22:09:12] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=42 to primary
+[22:09:12] Node 4: Received Commit_2 v=1 seq=36 (F->G amt=1 t=4)
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=36
+[22:09:12] Node 4: Received Commit_2 v=1 seq=37 (B->C amt=2 t=5)
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=37
+[22:09:12] Node 4: Transaction F->G 1 executed
+[22:09:12] Node 4: Executed seq=36 (F->G amt=1 t=4) result=true
+[22:09:12] Node 4: Removed executed request (queue=6)
+[22:09:12] Node 4: Restarted timer (6 pending)
+[22:09:12] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:12] [DBG-Execute] Node 4: not executing seq=36 (LastExecuted=36). Waiting for gap to close.
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=37
+[22:09:12] Node 4: Received request (F->G amt=1 t=5)
+[22:09:12] Node 4: Forwarding client request to primary 1
+[22:09:12] Node 4: Received Commit_2 v=1 seq=38 (E->F amt=1 t=4)
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=38
+[22:09:12] Node 4: Transaction B->C 2 executed
+[22:09:12] Node 4: Executed seq=37 (B->C amt=2 t=5) result=true
+[22:09:12] Node 4: Removed executed request (queue=5)
+[22:09:12] Node 4: Restarted timer (5 pending)
+[22:09:12] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:12] [DBG-Execute] Node 4: not executing seq=37 (LastExecuted=37). Waiting for gap to close.
+[22:09:12] [DBG-Execute] Node 4: not executing seq=37 (LastExecuted=37). Waiting for gap to close.
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=38
+[22:09:12] Node 4: Received Commit_2 v=1 seq=39 (J->A amt=1 t=4)
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=39
+[22:09:12] Node 4: Transaction E->F 1 executed
+[22:09:12] Node 4: Executed seq=38 (E->F amt=1 t=4) result=true
+[22:09:12] Node 4: Removed executed request (queue=4)
+[22:09:12] Node 4: Restarted timer (4 pending)
+[22:09:12] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:12] [DBG-Execute] Node 4: not executing seq=38 (LastExecuted=38). Waiting for gap to close.
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=39
+[22:09:12] [DBG-Execute] Node 4: not executing seq=38 (LastExecuted=38). Waiting for gap to close.
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=39
+[22:09:12] Node 4: Received Prepare_2 v=1 seq=41 (D->E amt=1 t=5)
+[22:09:12] Node 4: Sending Commit_1 v=1 seq=41 (D->E amt=1 t=5)
+[22:09:12] Node 4: Transaction J->A 1 executed
+[22:09:12] [DBG-Send] Node 4: Sending Commit_1 v=1 s=41 to primary
+[22:09:12] Node 4: Executed seq=39 (J->A amt=1 t=4) result=true
+[22:09:12] Node 4: Removed executed request (queue=3)
+[22:09:12] Node 4: Restarted timer (3 pending)
+[22:09:12] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:12] [DBG-Execute] Node 4: not executing seq=39 (LastExecuted=39). Waiting for gap to close.
+[22:09:12] [DBG-Execute] Node 4: not executing seq=39 (LastExecuted=39). Waiting for gap to close.
+[22:09:12] [DBG-Execute] Node 4: not executing seq=39 (LastExecuted=39). Waiting for gap to close.
+[22:09:12] Node 4: Received PrePrepare v=1 seq=43 (G->H amt=1 t=4)
+[22:09:12] Node 4: Added pending request (queue=4)
+[22:09:12] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=43 to primary
+[22:09:12] Node 4: Received Prepare_2 v=1 seq=42 (C->D amt=1 t=5)
+[22:09:12] Node 4: Sending Commit_1 v=1 seq=42 (C->D amt=1 t=5)
+[22:09:12] [DBG-Send] Node 4: Sending Commit_1 v=1 s=42 to primary
+[22:09:12] Node 4: Added pending request (queue=4)
+[22:09:12] Node 4: Received PrePrepare v=1 seq=44 (J->A amt=1 t=5)
+[22:09:12] Node 4: Added pending request (queue=5)
+[22:09:12] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=44 to primary
+[22:09:12] Node 4: Received Prepare_2 v=1 seq=43 (G->H amt=1 t=4)
+[22:09:12] Node 4: Sending Commit_1 v=1 seq=43 (G->H amt=1 t=4)
+[22:09:12] [DBG-Send] Node 4: Sending Commit_1 v=1 s=43 to primary
+[22:09:12] Node 4: Received PrePrepare v=1 seq=45 (I->J amt=1 t=5)
+[22:09:12] Node 4: Added pending request (queue=6)
+[22:09:12] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=45 to primary
+[22:09:12] Node 4: Received PrePrepare v=1 seq=46 (H->I amt=1 t=4)
+[22:09:12] Node 4: Added pending request (queue=7)
+[22:09:12] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=46 to primary
+[22:09:12] Node 4: Received Prepare_2 v=1 seq=44 (J->A amt=1 t=5)
+[22:09:12] Node 4: Sending Commit_1 v=1 seq=44 (J->A amt=1 t=5)
+[22:09:12] [DBG-Send] Node 4: Sending Commit_1 v=1 s=44 to primary
+[22:09:12] Node 4: Received Prepare_2 v=1 seq=45 (I->J amt=1 t=5)
+[22:09:12] Node 4: Sending Commit_1 v=1 seq=45 (I->J amt=1 t=5)
+[22:09:12] [DBG-Send] Node 4: Sending Commit_1 v=1 s=45 to primary
+[22:09:12] Node 4: Received Commit_2 v=1 seq=40 (I->J amt=1 t=4)
+[22:09:12] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=40
+[22:09:12] Node 4: Transaction I->J 1 executed
+[22:09:12] Node 4: Executed seq=40 (I->J amt=1 t=4) result=true
+[22:09:12] Node 4: Removed executed request (queue=6)
+[22:09:12] Node 4: Restarted timer (6 pending)
+[22:09:12] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:12] Node 4: Received Prepare_2 v=1 seq=46 (H->I amt=1 t=4)
+[22:09:12] Node 4: Creating checkpoint seq=40
+[22:09:12] Node 4: Sending Commit_1 v=1 seq=46 (H->I amt=1 t=4)
+[22:09:12] Node 4: Received checkpoint seq=40
+[22:09:12] [DBG-Send] Node 4: dialing n1 for NodeService.Checkpoint
+[22:09:12] [DBG-Send] Node 4: Sending Commit_1 v=1 s=46 to primary
+[22:09:12] [DBG-Send] Node 4: dialing n2 for NodeService.Checkpoint
+[22:09:12] [DBG-Send] Node 4: dialing n3 for NodeService.Checkpoint
+[22:09:12] Node 4: Received checkpoint seq=40
+[22:09:12] [DBG-Send] Node 4: dialing n5 for NodeService.Checkpoint
+[22:09:12] [DBG-Reply] Node 4: NodeService.Checkpoint -> 127.0.0.1:8002 reply=ok
+[22:09:12] [DBG-Send] Node 4: dialing n6 for NodeService.Checkpoint
+[22:09:12] [DBG-Reply] Node 4: NodeService.Checkpoint -> 127.0.0.1:8001 reply=ok
+[22:09:12] Node 4: Received checkpoint seq=40
+[22:09:12] Node 4: Received checkpoint seq=40
+[22:09:13] [DBG-Send] Node 4: dialing n7 for NodeService.Checkpoint
+[22:09:13] [DBG-Reply] Node 4: NodeService.Checkpoint -> 127.0.0.1:8005 reply=ok
+[22:09:13] [Node 4] failed to create TSS Checkpoint signature: insufficient signatures: have 4, need 5
+[22:09:13] [DBG-Execute] Node 4: not executing seq=40 (LastExecuted=40). Waiting for gap to close.
+[22:09:13] [Node 4] RPC call error to 127.0.0.1:8003 for NodeService.Checkpoint: insufficient signatures: have 4, need 5
+[22:09:13] [Node 4] failed to dial 127.0.0.1:8007 for NodeService.Checkpoint: dial tcp 127.0.0.1:8007: connectex: No connection could be made because the target machine actively refused it.
+[22:09:13] [Node 4] RPC call error to 127.0.0.1:8006 for NodeService.Checkpoint: insufficient signatures: have 4, need 5
+[22:09:13] Node 4: Received PrePrepare v=1 seq=47 (F->G amt=1 t=5)
+[22:09:13] Node 4: Added pending request (queue=7)
+[22:09:13] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=47 to primary
+[22:09:13] Node 4: Added pending request (queue=7)
+[22:09:13] Node 4: Received PrePrepare v=1 seq=48 (E->F amt=1 t=5)
+[22:09:13] Node 4: Added pending request (queue=8)
+[22:09:13] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=48 to primary
+[22:09:13] Node 4: Received Commit_2 v=1 seq=42 (C->D amt=1 t=5)
+[22:09:13] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=42
+[22:09:13] [DBG-Execute] Node 4: not executing seq=42 (LastExecuted=40). Waiting for gap to close.
+[22:09:13] Node 4: Received Commit_2 v=1 seq=41 (D->E amt=1 t=5)
+[22:09:13] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=41
+[22:09:13] Node 4: Received Commit_2 v=1 seq=43 (G->H amt=1 t=4)
+[22:09:13] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=43
+[22:09:13] Node 4: Received Prepare_2 v=1 seq=47 (F->G amt=1 t=5)
+[22:09:13] Node 4: Transaction D->E 1 executed
+[22:09:13] Node 4: Sending Commit_1 v=1 seq=47 (F->G amt=1 t=5)
+[22:09:13] Node 4: Executed seq=41 (D->E amt=1 t=5) result=true
+[22:09:13] Node 4: Received Prepare_2 v=1 seq=48 (E->F amt=1 t=5)
+[22:09:13] [DBG-Send] Node 4: Sending Commit_1 v=1 s=47 to primary
+[22:09:13] Node 4: Removed executed request (queue=7)
+[22:09:13] Node 4: Restarted timer (7 pending)
+[22:09:13] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:13] Node 4: Sending Commit_1 v=1 seq=48 (E->F amt=1 t=5)
+[22:09:13] [DBG-Execute] Node 4: not executing seq=41 (LastExecuted=41). Waiting for gap to close.
+[22:09:13] [DBG-Send] Node 4: Sending Commit_1 v=1 s=48 to primary
+[22:09:13] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=42
+[22:09:13] [DBG-Execute] Node 4: not executing seq=43 (LastExecuted=41). Waiting for gap to close.
+[22:09:13] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=43
+[22:09:13] Node 4: Transaction C->D 1 executed
+[22:09:13] Node 4: Executed seq=42 (C->D amt=1 t=5) result=true
+[22:09:13] Node 4: Removed executed request (queue=6)
+[22:09:13] Node 4: Restarted timer (6 pending)
+[22:09:13] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:13] [DBG-Execute] Node 4: not executing seq=42 (LastExecuted=42). Waiting for gap to close.
+[22:09:13] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=43
+[22:09:13] Node 4: Transaction G->H 1 executed
+[22:09:13] Node 4: Executed seq=43 (G->H amt=1 t=4) result=true
+[22:09:13] Node 4: Removed executed request (queue=5)
+[22:09:13] Node 4: Restarted timer (5 pending)
+[22:09:13] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:13] [DBG-Execute] Node 4: not executing seq=43 (LastExecuted=43). Waiting for gap to close.
+[22:09:13] [DBG-Execute] Node 4: not executing seq=43 (LastExecuted=43). Waiting for gap to close.
+[22:09:13] Node 4: Received checkpoint seq=30
+[22:09:13] Node 4: Created threshold checkpoint from 5 nodes seq=30
+[22:09:13] Node 4: Checkpoint stable seq=30
+[22:09:13] Node 4: Garbage collection completed, watermark=30, entries marked as checkpointed: 33
+[22:09:13] Node 4: Received Commit_2 v=1 seq=44 (J->A amt=1 t=5)
+[22:09:13] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=44
+[22:09:13] Node 4: Transaction J->A 1 executed
+[22:09:13] Node 4: Executed seq=44 (J->A amt=1 t=5) result=true
+[22:09:13] Node 4: Removed executed request (queue=4)
+[22:09:13] Node 4: Restarted timer (4 pending)
+[22:09:13] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:13] [DBG-Execute] Node 4: not executing seq=44 (LastExecuted=44). Waiting for gap to close.
+[22:09:13] Node 4: Received Commit_2 v=1 seq=45 (I->J amt=1 t=5)
+[22:09:13] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=45
+[22:09:13] Node 4: Transaction I->J 1 executed
+[22:09:13] Node 4: Executed seq=45 (I->J amt=1 t=5) result=true
+[22:09:13] Node 4: Removed executed request (queue=3)
+[22:09:13] Node 4: Restarted timer (3 pending)
+[22:09:13] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:13] [DBG-Execute] Node 4: not executing seq=45 (LastExecuted=45). Waiting for gap to close.
+[22:09:13] Node 4: Received Commit_2 v=1 seq=46 (H->I amt=1 t=4)
+[22:09:13] Node 4: Received PrePrepare v=1 seq=49 (G->H amt=1 t=5)
+[22:09:13] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=46
+[22:09:13] Node 4: Added pending request (queue=4)
+[22:09:13] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=49 to primary
+[22:09:13] Node 4: Transaction H->I 1 executed
+[22:09:13] Node 4: Executed seq=46 (H->I amt=1 t=4) result=true
+[22:09:13] Node 4: Removed executed request (queue=3)
+[22:09:13] Node 4: Restarted timer (3 pending)
+[22:09:13] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:13] [DBG-Execute] Node 4: not executing seq=46 (LastExecuted=46). Waiting for gap to close.
+[22:09:13] Node 4: Received Commit_2 v=1 seq=48 (E->F amt=1 t=5)
+[22:09:13] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=48
+[22:09:13] [DBG-Execute] Node 4: not executing seq=48 (LastExecuted=46). Waiting for gap to close.
+[22:09:13] Node 4: Received Prepare_2 v=1 seq=49 (G->H amt=1 t=5)
+[22:09:13] Node 4: Sending Commit_1 v=1 seq=49 (G->H amt=1 t=5)
+[22:09:13] [DBG-Send] Node 4: Sending Commit_1 v=1 s=49 to primary
+[22:09:13] Node 4: Received Commit_2 v=1 seq=47 (F->G amt=1 t=5)
+[22:09:13] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=47
+[22:09:13] Node 4: Transaction F->G 1 executed
+[22:09:13] Node 4: Executed seq=47 (F->G amt=1 t=5) result=true
+[22:09:13] Node 4: Removed executed request (queue=2)
+[22:09:13] Node 4: Restarted timer (2 pending)
+[22:09:13] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:13] [DBG-Execute] Node 4: not executing seq=47 (LastExecuted=47). Waiting for gap to close.
+[22:09:13] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=48
+[22:09:13] Node 4: Transaction E->F 1 executed
+[22:09:13] Node 4: Executed seq=48 (E->F amt=1 t=5) result=true
+[22:09:13] Node 4: Removed executed request (queue=1)
+[22:09:13] Node 4: Restarted timer (1 pending)
+[22:09:13] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:13] [DBG-Execute] Node 4: not executing seq=48 (LastExecuted=48). Waiting for gap to close.
+[22:09:13] Node 4: Received PrePrepare v=1 seq=50 (H->I amt=1 t=5)
+[22:09:13] Node 4: Added pending request (queue=2)
+[22:09:13] [DBG-Send] Node 4: Sending Prepare_1 v=1 s=50 to primary
+[22:09:13] Node 4: Received Prepare_2 v=1 seq=50 (H->I amt=1 t=5)
+[22:09:13] Node 4: Sending Commit_1 v=1 seq=50 (H->I amt=1 t=5)
+[22:09:13] [DBG-Send] Node 4: Sending Commit_1 v=1 s=50 to primary
+[22:09:13] Node 4: Received Commit_2 v=1 seq=49 (G->H amt=1 t=5)
+[22:09:13] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=49
+[22:09:13] Node 4: Transaction G->H 1 executed
+[22:09:13] Node 4: Executed seq=49 (G->H amt=1 t=5) result=true
+[22:09:13] Node 4: Removed executed request (queue=1)
+[22:09:13] Node 4: Restarted timer (1 pending)
+[22:09:13] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:13] [DBG-Execute] Node 4: not executing seq=49 (LastExecuted=49). Waiting for gap to close.
+[22:09:13] Node 4: Received Commit_2 v=1 seq=50 (H->I amt=1 t=5)
+[22:09:13] [SELECTOR] Node 4: Matched O_set request with Commit_2 for seq=50
+[22:09:13] Node 4: Transaction H->I 1 executed
+[22:09:13] Node 4: Executed seq=50 (H->I amt=1 t=5) result=true
+[22:09:13] Node 4: Removed executed request (queue=0)
+[22:09:13] Node 4: Stopped timer - no pending requests
+[22:09:13] Node 4: Stored executed request in TxnsProcessed for duplicate detection
+[22:09:13] Node 4: Received checkpoint seq=50
+[22:09:13] Node 4: Creating checkpoint seq=50
+[22:09:13] Node 4: Received checkpoint seq=50
+[22:09:13] [DBG-Send] Node 4: dialing n1 for NodeService.Checkpoint
+[22:09:13] Node 4: Received checkpoint seq=50
+[22:09:13] [DBG-Send] Node 4: dialing n2 for NodeService.Checkpoint
+[22:09:13] [DBG-Send] Node 4: dialing n3 for NodeService.Checkpoint
+[22:09:13] [DBG-Send] Node 4: dialing n5 for NodeService.Checkpoint
+[22:09:13] [DBG-Send] Node 4: dialing n6 for NodeService.Checkpoint
+[22:09:13] [Node 4] RPC call error to 127.0.0.1:8001 for NodeService.Checkpoint: insufficient signatures: have 4, need 5
+[22:09:13] [DBG-Send] Node 4: dialing n7 for NodeService.Checkpoint
+[22:09:13] [DBG-Reply] Node 4: NodeService.Checkpoint -> 127.0.0.1:8003 reply=ok
+[22:09:13] Node 4: Received checkpoint seq=50
+[22:09:13] [DBG-Reply] Node 4: NodeService.Checkpoint -> 127.0.0.1:8002 reply=ok
+[22:09:13] [DBG-Reply] Node 4: NodeService.Checkpoint -> 127.0.0.1:8006 reply=ok
+[22:09:13] [DBG-Execute] Node 4: not executing seq=50 (LastExecuted=50). Waiting for gap to close.
+[22:09:13] [Node 4] failed to dial 127.0.0.1:8007 for NodeService.Checkpoint: dial tcp 127.0.0.1:8007: connectex: No connection could be made because the target machine actively refused it.
+[22:09:13] [Node 4] RPC call error to 127.0.0.1:8005 for NodeService.Checkpoint: insufficient signatures: have 4, need 5
+[22:09:13] [Node 4] failed to create TSS Checkpoint signature: insufficient signatures: have 4, need 5
+[22:09:14] Node 4: Received checkpoint seq=40
+[22:09:14] Node 4: Created threshold checkpoint from 5 nodes seq=40
+[22:09:14] Node 4: Checkpoint stable seq=40
+[22:09:14] Node 4: Garbage collection completed, watermark=40, entries marked as checkpointed: 44
+[22:09:15] Node 4: Received checkpoint seq=50
+[22:09:15] Node 4: Created threshold checkpoint from 5 nodes seq=50
+[22:09:15] Node 4: Checkpoint stable seq=50
+[22:09:15] Node 4: Garbage collection completed, watermark=50, entries marked as checkpointed: 55

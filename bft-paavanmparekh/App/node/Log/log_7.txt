@@ -1,0 +1,213 @@
+[21:59:18] Node 7: Database initialized
+[21:59:18] Node 7: STARTED (view=1, primary=n1)
+[21:59:18] Node 7: Started RPC listener
+[21:59:29] Node 7: Status changed to LIVE
+[21:59:29] Node 7: Status changed to NON-BYZANTINE
+[21:59:29] Node 7: Received request (H-> amt=0 t=1)
+[21:59:29] Node 7: Read-only result H balance=10
+[21:59:29] Node 7: Received request (E->F amt=1 t=1)
+[21:59:29] Node 7: Received request (C->D amt=1 t=1)
+[21:59:29] Node 7: Forwarding client request to primary 1
+[21:59:29] Node 7: Received request (A->B amt=1 t=1)
+[21:59:29] Node 7: Forwarding client request to primary 1
+[21:59:29] Node 7: Received request (G->H amt=1 t=1)
+[21:59:29] Node 7: Added pending request (queue=1)
+[21:59:29] Node 7: Forwarding client request to primary 1
+[21:59:29] Node 7: Forwarding client request to primary 1
+[21:59:29] Node 7: Started request timer
+[21:59:29] Node 7: Added pending request (queue=2)
+[21:59:29] Node 7: Added pending request (queue=3)
+[21:59:29] Node 7: Added pending request (queue=4)
+[21:59:35] Node 7: REQUEST TIMEOUT - initiating view change
+[21:59:35] Node 7: Constructing ViewChange v=1->2
+[21:59:35] [VC-TIMEOUT] Node 7: VC from n7 for v=2 n=0 C=no P_count=0
+[21:59:35] Node 7: Broadcasting ViewChange v=1->2
+[21:59:35] Node 7: Entering VIEW CHANGE mode
+[21:59:35] [VIEW-CHANGE] Node 7: Stopped request timer during VC
+[21:59:35] [DBG-Send] Node 7: dialing n1 for NodeService.ViewChange
+[21:59:35] [DBG-Send] Node 7: dialing n2 for NodeService.ViewChange
+[21:59:35] [DBG-Reply] Node 7: NodeService.ViewChange -> 127.0.0.1:8001 reply=node_failed
+[21:59:35] [DBG-Send] Node 7: dialing n3 for NodeService.ViewChange
+[21:59:35] [DBG-Reply] Node 7: NodeService.ViewChange -> 127.0.0.1:8002 reply=node_failed
+[21:59:35] [DBG-Send] Node 7: dialing n4 for NodeService.ViewChange
+[21:59:35] [DBG-Send] Node 7: dialing n5 for NodeService.ViewChange
+[21:59:35] [DBG-Send] Node 7: dialing n6 for NodeService.ViewChange
+[21:59:35] [VIEW-CHANGE] Node 7: Received ViewChange from n6 for v=2 (current_view=1)
+[21:59:35] [VIEW-CHANGE] Node 7: Signature verified for ViewChange from n6 v=2
+[21:59:35] [VC-RECV] Node 7: VC from n6 for v=2 n=0 C=no P_count=0
+[21:59:35] [VIEW-CHANGE] Node 7: I am backup for v=2 (primary=n2), handling as backup
+[21:59:35] [BACKUP] Node 7: Stored ViewChange from n6 for v=2 (total=1)
+[21:59:35] [VIEW-CHANGE] Node 7: Received ViewChange from n4 for v=2 (current_view=1)
+[21:59:35] [BACKUP] Node 7: Checking f+1 rule - have 1 ViewChanges for views > 1
+[21:59:35] [VIEW-CHANGE] Node 7: Received ViewChange from n5 for v=2 (current_view=1)
+[21:59:35] [VIEW-CHANGE] Node 7: Signature verified for ViewChange from n4 v=2
+[21:59:35] [BACKUP] Node 7: Need 4 more ViewChanges for v=2 (have 1/5)
+[21:59:35] [VIEW-CHANGE] Node 7: Signature verified for ViewChange from n5 v=2
+[21:59:35] [VC-RECV] Node 7: VC from n4 for v=2 n=0 C=no P_count=0
+[21:59:35] [VIEW-CHANGE] Node 7: Received ViewChange from n3 for v=2 (current_view=1)
+[21:59:35] [VC-RECV] Node 7: VC from n5 for v=2 n=0 C=no P_count=0
+[21:59:35] [VIEW-CHANGE] Node 7: I am backup for v=2 (primary=n2), handling as backup
+[21:59:35] [VIEW-CHANGE] Node 7: Signature verified for ViewChange from n3 v=2
+[21:59:35] [VIEW-CHANGE] Node 7: I am backup for v=2 (primary=n2), handling as backup
+[21:59:35] [BACKUP] Node 7: Stored ViewChange from n4 for v=2 (total=2)
+[21:59:35] [VC-RECV] Node 7: VC from n3 for v=2 n=0 C=no P_count=0
+[21:59:35] [BACKUP] Node 7: Checking f+1 rule - have 2 ViewChanges for views > 1
+[21:59:35] [DBG-Reply] Node 7: NodeService.ViewChange -> 127.0.0.1:8006 reply=ok
+[21:59:35] [VIEW-CHANGE] Node 7: I am backup for v=2 (primary=n2), handling as backup
+[21:59:35] [BACKUP] Node 7: Need 3 more ViewChanges for v=2 (have 2/5)
+[21:59:35] [DBG-Reply] Node 7: NodeService.ViewChange -> 127.0.0.1:8005 reply=ok
+[21:59:35] [BACKUP] Node 7: Stored ViewChange from n5 for v=2 (total=3)
+[21:59:35] [DBG-Reply] Node 7: NodeService.ViewChange -> 127.0.0.1:8003 reply=ok
+[21:59:35] [DBG-Reply] Node 7: NodeService.ViewChange -> 127.0.0.1:8004 reply=ok
+[21:59:35] [BACKUP] Node 7: Checking f+1 rule - have 3 ViewChanges for views > 1
+[21:59:35] [BACKUP] Node 7: ViewChange already initiated for v=2, ignoring f+1 rule
+[21:59:35] [BACKUP] Node 7: Need 2 more ViewChanges for v=2 (have 3/5)
+[21:59:35] [BACKUP] Node 7: Stored ViewChange from n3 for v=2 (total=4)
+[21:59:35] [BACKUP] Node 7: Checking f+1 rule - have 4 ViewChanges for views > 1
+[21:59:35] [BACKUP] Node 7: ViewChange already initiated for v=2, ignoring f+1 rule
+[21:59:35] [BACKUP] Node 7: ViewChanges received for v=2 (4/5), starting NEW-VIEW timer
+[21:59:35] [TIMER] Node 7: Starting NEW-VIEW wait timer for v=2 (timeout=3s, multiplier=1)
+[21:59:38] [TIMER] Node 7: NEW-VIEW timer EXPIRED for v=2! No NEW-VIEW received, escalating to v=3
+[21:59:38] [TIMER] Node 7: Timeout multiplier increased to 2, triggering view change to v=3
+[21:59:38] [TRIGGER] Node 7: TRIGGERING ViewChange v=1->3
+[21:59:38] [TRIGGER] Node 7: Collected checkpoint n=0, prepared sets=0
+[21:59:38] [VC-TRIGGER] Node 7: VC from n7 for v=3 n=0 C=no P_count=0
+[21:59:38] [TRIGGER] Node 7: Broadcasting ViewChange v=1->3 to all nodes
+[21:59:38] Node 7: Entering VIEW CHANGE mode
+[21:59:38] [DBG-Send] Node 7: dialing n1 for NodeService.ViewChange
+[21:59:38] [DBG-Send] Node 7: dialing n2 for NodeService.ViewChange
+[21:59:38] [VIEW-CHANGE] Node 7: Received ViewChange from n5 for v=3 (current_view=1)
+[21:59:38] [DBG-Send] Node 7: dialing n3 for NodeService.ViewChange
+[21:59:38] [VIEW-CHANGE] Node 7: Signature verified for ViewChange from n5 v=3
+[21:59:38] [DBG-Reply] Node 7: NodeService.ViewChange -> 127.0.0.1:8001 reply=node_failed
+[21:59:38] [VIEW-CHANGE] Node 7: Received ViewChange from n6 for v=3 (current_view=1)
+[21:59:38] [DBG-Reply] Node 7: NodeService.ViewChange -> 127.0.0.1:8002 reply=node_failed
+[21:59:38] [DBG-Send] Node 7: dialing n4 for NodeService.ViewChange
+[21:59:38] [VC-RECV] Node 7: VC from n5 for v=3 n=0 C=no P_count=0
+[21:59:38] [VIEW-CHANGE] Node 7: Signature verified for ViewChange from n6 v=3
+[21:59:38] [DBG-Send] Node 7: dialing n5 for NodeService.ViewChange
+[21:59:38] [VIEW-CHANGE] Node 7: I am backup for v=3 (primary=n3), handling as backup
+[21:59:38] [VIEW-CHANGE] Node 7: Received ViewChange from n4 for v=3 (current_view=1)
+[21:59:38] [VC-RECV] Node 7: VC from n6 for v=3 n=0 C=no P_count=0
+[21:59:38] [VIEW-CHANGE] Node 7: Received ViewChange from n3 for v=3 (current_view=1)
+[21:59:38] [DBG-Send] Node 7: dialing n6 for NodeService.ViewChange
+[21:59:38] [BACKUP] Node 7: Stored ViewChange from n5 for v=3 (total=1)
+[21:59:38] [VIEW-CHANGE] Node 7: Signature verified for ViewChange from n4 v=3
+[21:59:38] [VIEW-CHANGE] Node 7: I am backup for v=3 (primary=n3), handling as backup
+[21:59:38] [VIEW-CHANGE] Node 7: Signature verified for ViewChange from n3 v=3
+[21:59:38] [TRIGGER] Node 7: Entering VIEW CHANGE mode for v=3
+[21:59:38] [BACKUP] Node 7: Checking f+1 rule - have 5 ViewChanges for views > 1
+[21:59:38] [VC-RECV] Node 7: VC from n4 for v=3 n=0 C=no P_count=0
+[21:59:38] [VC-RECV] Node 7: VC from n3 for v=3 n=0 C=no P_count=0
+[21:59:38] [BACKUP] Node 7: ViewChange already initiated for v=2, ignoring f+1 rule
+[21:59:38] [VIEW-CHANGE] Node 7: I am backup for v=3 (primary=n3), handling as backup
+[21:59:38] [VIEW-CHANGE] Node 7: I am backup for v=3 (primary=n3), handling as backup
+[21:59:38] [BACKUP] Node 7: Need 4 more ViewChanges for v=3 (have 1/5)
+[21:59:38] [BACKUP] Node 7: Stored ViewChange from n6 for v=3 (total=2)
+[21:59:38] [BACKUP] Node 7: Checking f+1 rule - have 6 ViewChanges for views > 1
+[21:59:38] [BACKUP] Node 7: ViewChange already initiated for v=2, ignoring f+1 rule
+[21:59:38] [BACKUP] Node 7: Need 3 more ViewChanges for v=3 (have 2/5)
+[21:59:38] [BACKUP] Node 7: Stored ViewChange from n4 for v=3 (total=3)
+[21:59:38] [BACKUP] Node 7: Checking f+1 rule - have 7 ViewChanges for views > 1
+[21:59:38] [BACKUP] Node 7: ViewChange already initiated for v=2, ignoring f+1 rule
+[21:59:38] [BACKUP] Node 7: Need 2 more ViewChanges for v=3 (have 3/5)
+[21:59:38] [DBG-Reply] Node 7: NodeService.ViewChange -> 127.0.0.1:8004 reply=ok
+[21:59:38] [BACKUP] Node 7: Stored ViewChange from n3 for v=3 (total=4)
+[21:59:38] [BACKUP] Node 7: Checking f+1 rule - have 8 ViewChanges for views > 1
+[21:59:38] [BACKUP] Node 7: ViewChange already initiated for v=2, ignoring f+1 rule
+[21:59:38] [BACKUP] Node 7: ViewChanges received for v=3 (4/5), starting NEW-VIEW timer
+[21:59:38] [TIMER] Node 7: Starting NEW-VIEW wait timer for v=3 (timeout=6s, multiplier=2)
+[21:59:38] [DBG-Reply] Node 7: NodeService.ViewChange -> 127.0.0.1:8006 reply=ok
+[21:59:38] [DBG-Reply] Node 7: NodeService.ViewChange -> 127.0.0.1:8005 reply=ok
+[21:59:38] [NEW-VIEW-RCV] Node 7: Received NEW-VIEW v=3 (current_view=1)
+[21:59:38] [NEW-VIEW-RCV] Node 7: Expected primary for v=3 is n3
+[21:59:38] [NEW-VIEW-RCV] Node 7: NEW-VIEW signature verified from n3
+[21:59:38] [NEW-VIEW-RCV] Node 7: Validating 4 ViewChange messages in V_set
+[21:59:38] [NEW-VIEW-RCV] Node 7: V_set validation PASSED
+[21:59:38] [NEW-VIEW-RCV] Node 7: Verifying O_set correctness (0 PrePrepares)
+[21:59:38] [NEW-VIEW-RCV] Node 7: O_set verification PASSED
+[21:59:38] [NV-RCV] Node 7: NEW-VIEW v=3 V_count=4 O_count=0
+[21:59:38] [NV-RCV]   V_set: [21:59:38] n5(v=3)[21:59:38] , [21:59:38] n6(v=3)[21:59:38] , [21:59:38] n4(v=3)[21:59:38] , [21:59:38] n7(v=3)[21:59:38] 
+[21:59:38] [NEW-VIEW-RCV] Node 7: NEW-VIEW ACCEPTED! Entering view 3
+[21:59:38] [ENTER-VIEW] Node 7: Updating view 1->3
+[21:59:38] [ENTER-VIEW] Node 7: Reset lastSeq to 0 based on new view state
+[21:59:38] [ENTER-VIEW] Node 7: Cleared 0 ViewChange messages and reset ViewChange tracking
+[21:59:38] [ENTER-VIEW] Node 7: Stopped view change timer
+[21:59:38] [ENTER-VIEW] Node 7: Successfully entered NEW VIEW v=3
+[21:59:38] [NEW-VIEW-RCV] Node 7: Broadcasting prepares for 0 PrePrepares in O_set
+[21:59:38] [NEW-VIEW-RCV] Node 7: Successfully entered view 3
+[22:00:04] Node 7: Received request (E->F amt=1 t=1)
+[22:00:04] Node 7: Received request (C->D amt=1 t=1)
+[22:00:04] Node 7: Received request (A->B amt=1 t=1)
+[22:00:04] Node 7: Received request (G->H amt=1 t=1)
+[22:00:04] Node 7: Forwarding client request to primary 3
+[22:00:04] Node 7: Forwarding client request to primary 3
+[22:00:04] Node 7: Forwarding client request to primary 3
+[22:00:04] Node 7: Forwarding client request to primary 3
+[22:00:04] Node 7: Received PrePrepare v=3 seq=1 (E->F amt=1 t=1)
+[22:00:04] Node 7: Added pending request (queue=1)
+[22:00:04] Node 7: Started request timer
+[22:00:04] [DBG-Send] Node 7: Sending Prepare_1 v=3 s=1 to primary
+[22:00:04] Node 7: Received PrePrepare v=3 seq=2 (C->D amt=1 t=1)
+[22:00:04] Node 7: Added pending request (queue=2)
+[22:00:04] [DBG-Send] Node 7: Sending Prepare_1 v=3 s=2 to primary
+[22:00:04] Node 7: Received PrePrepare v=3 seq=3 (A->B amt=1 t=1)
+[22:00:04] Node 7: Added pending request (queue=3)
+[22:00:04] [DBG-Send] Node 7: Sending Prepare_1 v=3 s=3 to primary
+[22:00:04] Node 7: Added pending request (queue=3)
+[22:00:04] Node 7: Received PrePrepare v=3 seq=4 (G->H amt=1 t=1)
+[22:00:04] Node 7: Added pending request (queue=4)
+[22:00:04] Node 7: Added pending request (queue=4)
+[22:00:04] Node 7: Added pending request (queue=4)
+[22:00:04] Node 7: Added pending request (queue=4)
+[22:00:04] [DBG-Send] Node 7: Sending Prepare_1 v=3 s=4 to primary
+[22:00:04] Node 7: Received Prepare_2 v=3 seq=1 (E->F amt=1 t=1)
+[22:00:04] Node 7: Sending Commit_1 v=3 seq=1 (E->F amt=1 t=1)
+[22:00:04] [DBG-Send] Node 7: Sending Commit_1 v=3 s=1 to primary
+[22:00:04] Node 7: Received Prepare_2 v=3 seq=2 (C->D amt=1 t=1)
+[22:00:04] Node 7: Sending Commit_1 v=3 seq=2 (C->D amt=1 t=1)
+[22:00:04] [DBG-Send] Node 7: Sending Commit_1 v=3 s=2 to primary
+[22:00:04] Node 7: Received Prepare_2 v=3 seq=3 (A->B amt=1 t=1)
+[22:00:04] Node 7: Sending Commit_1 v=3 seq=3 (A->B amt=1 t=1)
+[22:00:04] [DBG-Send] Node 7: Sending Commit_1 v=3 s=3 to primary
+[22:00:04] Node 7: Received Commit_2 v=3 seq=2 (C->D amt=1 t=1)
+[22:00:04] [SELECTOR] Node 7: Matched O_set request with Commit_2 for seq=2
+[22:00:04] [DBG-Execute] Node 7: not executing seq=2 (LastExecuted=0). Waiting for gap to close.
+[22:00:04] Node 7: Received Prepare_2 v=3 seq=4 (G->H amt=1 t=1)
+[22:00:04] Node 7: Sending Commit_1 v=3 seq=4 (G->H amt=1 t=1)
+[22:00:04] [DBG-Send] Node 7: Sending Commit_1 v=3 s=4 to primary
+[22:00:04] Node 7: Received Commit_2 v=3 seq=1 (E->F amt=1 t=1)
+[22:00:04] [SELECTOR] Node 7: Matched O_set request with Commit_2 for seq=1
+[22:00:04] Node 7: Received Commit_2 v=3 seq=3 (A->B amt=1 t=1)
+[22:00:04] [SELECTOR] Node 7: Matched O_set request with Commit_2 for seq=3
+[22:00:04] Node 7: Transaction E->F 1 executed
+[22:00:04] Node 7: Executed seq=1 (E->F amt=1 t=1) result=true
+[22:00:04] Node 7: Removed executed request (queue=3)
+[22:00:04] Node 7: Restarted timer (3 pending)
+[22:00:04] Node 7: Stored executed request in TxnsProcessed for duplicate detection
+[22:00:04] [DBG-Execute] Node 7: not executing seq=1 (LastExecuted=1). Waiting for gap to close.
+[22:00:04] [SELECTOR] Node 7: Matched O_set request with Commit_2 for seq=2
+[22:00:04] [DBG-Execute] Node 7: not executing seq=3 (LastExecuted=1). Waiting for gap to close.
+[22:00:04] [SELECTOR] Node 7: Matched O_set request with Commit_2 for seq=3
+[22:00:05] Node 7: Transaction C->D 1 executed
+[22:00:05] Node 7: Executed seq=2 (C->D amt=1 t=1) result=true
+[22:00:05] Node 7: Removed executed request (queue=2)
+[22:00:05] Node 7: Restarted timer (2 pending)
+[22:00:05] Node 7: Stored executed request in TxnsProcessed for duplicate detection
+[22:00:05] Node 7: Received Commit_2 v=3 seq=4 (G->H amt=1 t=1)
+[22:00:05] [DBG-Execute] Node 7: not executing seq=2 (LastExecuted=2). Waiting for gap to close.
+[22:00:05] [SELECTOR] Node 7: Matched O_set request with Commit_2 for seq=4
+[22:00:05] Node 7: Transaction A->B 1 executed
+[22:00:05] Node 7: Executed seq=3 (A->B amt=1 t=1) result=true
+[22:00:05] Node 7: Removed executed request (queue=1)
+[22:00:05] Node 7: Restarted timer (1 pending)
+[22:00:05] Node 7: Stored executed request in TxnsProcessed for duplicate detection
+[22:00:05] [DBG-Execute] Node 7: not executing seq=3 (LastExecuted=3). Waiting for gap to close.
+[22:00:05] [SELECTOR] Node 7: Matched O_set request with Commit_2 for seq=4
+[22:00:05] Node 7: Transaction G->H 1 executed
+[22:00:05] Node 7: Executed seq=4 (G->H amt=1 t=1) result=true
+[22:00:05] Node 7: Removed executed request (queue=0)
+[22:00:05] Node 7: Stopped timer - no pending requests
+[22:00:05] Node 7: Stored executed request in TxnsProcessed for duplicate detection
+[22:00:05] [DBG-Execute] Node 7: not executing seq=4 (LastExecuted=4). Waiting for gap to close.
+[22:00:05] [DBG-Execute] Node 7: not executing seq=4 (LastExecuted=4). Waiting for gap to close.
